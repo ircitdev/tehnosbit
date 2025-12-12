@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Скупка техники в Михайловке. Честная оценка за 15 минут. Деньги сразу. Смартфоны, ноутбуки, инструменты, бытовая техника.">
+    <meta name="keywords" content="скупка техники, продать телефон, сдать ноутбук, скупка Михайловка, продать б/у технику">
+    <title>Скупка техники — Техносбыт | Честная оценка за 15 минут</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/styles.css">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <div class="header-inner">
+                <a href="index.html" class="logo">
+                    Техно<span>Сбыт</span>
+                </a>
+
+                <nav class="nav" id="nav">
+                    <ul class="nav-list">
+                        <li><a href="catalog.html" class="nav-link">Каталог</a></li>
+                        <li><a href="skupka.html" class="nav-link active">Скупка</a></li>
+                        <li><a href="techno-select.html" class="nav-link">TechnoSelect</a></li>
+                        <li><a href="dostavka.html" class="nav-link">Доставка</a></li>
+                        <li><a href="garantiya.html" class="nav-link">Гарантия</a></li>
+                        <li><a href="otzyvy.html" class="nav-link">Отзывы</a></li>
+                        <li><a href="about.html" class="nav-link">О нас</a></li>
+                        <li><a href="kontakty.html" class="nav-link">Контакты</a></li>
+                    </ul>
+
+                    <a href="tel:+78442000000" class="header-phone">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                        </svg>
+                        <span>8 (844) 200-00-00</span>
+                    </a>
+                </nav>
+
+                <button class="menu-toggle" id="menuToggle" aria-label="Меню">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" style="min-height: auto; padding: 120px 0 80px;">
+        <div class="container">
+            <div class="hero-inner">
+                <div class="hero-content">
+                    <div class="hero-badge">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <polyline points="12 6 12 12 16 14"/>
+                        </svg>
+                        Оценка за 10-15 минут
+                    </div>
+
+                    <h1 class="hero-title">
+                        Сдайте технику —<br>
+                        <span>получите деньги сразу</span>
+                    </h1>
+
+                    <p class="hero-subtitle">
+                        Честная оценка по чек-листу из 47 параметров.
+                        Без онлайн-цен и ложных обещаний — только реальная стоимость после диагностики.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#form" class="btn btn-primary btn-lg">
+                            Записаться на оценку
+                        </a>
+                        <a href="tel:+78442000000" class="btn btn-outline btn-lg">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                            </svg>
+                            Позвонить
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-image">
+                    <img src="img/5.jpg" alt="Процесс оценки техники в Техносбыт" style="width: 100%; height: 400px; object-fit: cover; border-radius: 16px;">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why In-Store Section -->
+    <section class="section" style="background: var(--gray-100);">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Почему оценка только на месте?</h2>
+                <p class="section-subtitle">
+                    Мы принципиально не называем цену по телефону или онлайн
+                </p>
+            </div>
+
+            <div class="trust-grid">
+                <div class="trust-card">
+                    <div class="trust-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <line x1="12" y1="8" x2="12" y2="12"/>
+                            <line x1="12" y1="16" x2="12.01" y2="16"/>
+                        </svg>
+                    </div>
+                    <h4>Честность</h4>
+                    <p>Состояние техники невозможно оценить по фото. Мы не хотим давать ложных ожиданий.</p>
+                </div>
+
+                <div class="trust-card">
+                    <div class="trust-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                            <circle cx="12" cy="12" r="3"/>
+                        </svg>
+                    </div>
+                    <h4>Прозрачность</h4>
+                    <p>Вы видите весь процесс диагностики. Никаких скрытых манипуляций с ценой.</p>
+                </div>
+
+                <div class="trust-card">
+                    <div class="trust-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <polyline points="12 6 12 12 16 14"/>
+                        </svg>
+                    </div>
+                    <h4>Скорость</h4>
+                    <p>Диагностика занимает всего 10-15 минут. Вы сразу знаете финальную цену.</p>
+                </div>
+
+                <div class="trust-card">
+                    <div class="trust-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="1" y="4" width="22" height="16" rx="2" ry="2"/>
+                            <line x1="1" y1="10" x2="23" y2="10"/>
+                        </svg>
+                    </div>
+                    <h4>Деньги сразу</h4>
+                    <p>После оценки — мгновенная выплата наличными или переводом на карту.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Как проходит оценка</h2>
+                <p class="section-subtitle">
+                    4 простых шага — и деньги у вас
+                </p>
+            </div>
+
+            <div class="process-grid">
+                <div class="process-step">
+                    <div class="step-number">1</div>
+                    <h4 class="step-title">Приносите технику</h4>
+                    <p class="step-desc">Приезжайте в любой из двух магазинов в Михайловке. Запись не обязательна, но желательна для крупногабарита.</p>
+                </div>
+
+                <div class="process-step">
+                    <div class="step-number">2</div>
+                    <h4 class="step-title">Проверяем по чек-листу</h4>
+                    <p class="step-desc">Открытая диагностика по 47 параметрам при вас. Вы видите, что и как мы проверяем.</p>
+                </div>
+
+                <div class="process-step">
+                    <div class="step-number">3</div>
+                    <h4 class="step-title">Называем цену</h4>
+                    <p class="step-desc">Одна честная финальная цена. Без торга, без скрытых условий, без «потом позвоним».</p>
+                </div>
+
+                <div class="process-step">
+                    <div class="step-number">4</div>
+                    <h4 class="step-title">Получаете деньги</h4>
+                    <p class="step-desc">Наличными или переводом на карту — сразу после подписания акта приёма.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="section" style="background: var(--gray-100);">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Что мы покупаем</h2>
+                <p class="section-subtitle">
+                    Принимаем технику в любом состоянии — рабочую и на запчасти
+                </p>
+            </div>
+
+            <div class="categories-grid">
+                <div class="category-card">
+                    <div class="category-icon">📱</div>
+                    <div class="category-name">Смартфоны</div>
+                    <div class="category-count">iPhone, Samsung, Xiaomi, Poco, Redmi</div>
+                </div>
+
+                <div class="category-card">
+                    <div class="category-icon">💻</div>
+                    <div class="category-name">Ноутбуки</div>
+                    <div class="category-count">MacBook, ThinkPad, ASUS, HP, игровые</div>
+                </div>
+
+                <div class="category-card">
+                    <div class="category-icon">🖥</div>
+                    <div class="category-name">Компьютеры</div>
+                    <div class="category-count">Системные блоки, мониторы, комплектующие</div>
+                </div>
+
+                <div class="category-card">
+                    <div class="category-icon">📺</div>
+                    <div class="category-name">Телевизоры</div>
+                    <div class="category-count">LED, Smart TV, плазменные панели</div>
+                </div>
+
+                <div class="category-card">
+                    <div class="category-icon">🎮</div>
+                    <div class="category-name">Игровые приставки</div>
+                    <div class="category-count">PlayStation 4/5, Xbox, Nintendo Switch</div>
+                </div>
+
+                <div class="category-card">
+                    <div class="category-icon">🛠</div>
+                    <div class="category-name">Электроинструмент</div>
+                    <div class="category-count">Makita, Bosch, DeWalt, перфораторы, шуруповёрты</div>
+                </div>
+
+                <div class="category-card">
+                    <div class="category-icon">🧺</div>
+                    <div class="category-name">Бытовая техника</div>
+                    <div class="category-count">Стиральные машины, холодильники, пылесосы</div>
+                </div>
+
+                <div class="category-card">
+                    <div class="category-icon">🚲</div>
+                    <div class="category-name">Электротранспорт</div>
+                    <div class="category-count">Самокаты, велосипеды, гироскутеры</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- What Affects Price Section -->
+    <section class="section">
+        <div class="container">
+            <div class="ts-grid" style="gap: 3rem;">
+                <div>
+                    <h2 class="section-title">Что влияет на цену</h2>
+                    <p style="color: var(--gray-600); margin-bottom: 2rem;">
+                        Цена зависит от нескольких факторов. Чем лучше состояние и полнее комплект — тем выше оценка.
+                    </p>
+
+                    <div style="display: grid; gap: 1.5rem;">
+                        <div style="display: flex; gap: 1rem; align-items: flex-start;">
+                            <div style="width: 40px; height: 40px; background: var(--primary); border-radius: 8px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                                    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 style="margin-bottom: 0.25rem;">Состояние устройства</h4>
+                                <p style="color: var(--gray-600); margin: 0; font-size: 0.9375rem;">
+                                    Грейд A (идеальное), B (хорошее), C (с дефектами). Каждый грейд имеет свою ценовую вилку.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div style="display: flex; gap: 1rem; align-items: flex-start;">
+                            <div style="width: 40px; height: 40px; background: var(--primary); border-radius: 8px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                                    <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 style="margin-bottom: 0.25rem;">Комплектация</h4>
+                                <p style="color: var(--gray-600); margin: 0; font-size: 0.9375rem;">
+                                    Коробка, зарядка, документы, аксессуары — всё это увеличивает стоимость.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div style="display: flex; gap: 1rem; align-items: flex-start;">
+                            <div style="width: 40px; height: 40px; background: var(--primary); border-radius: 8px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                                    <line x1="12" y1="1" x2="12" y2="23"/>
+                                    <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 style="margin-bottom: 0.25rem;">Рыночная стоимость</h4>
+                                <p style="color: var(--gray-600); margin: 0; font-size: 0.9375rem;">
+                                    Актуальные цены на вторичном рынке определяют верхнюю границу оценки.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div style="display: flex; gap: 1rem; align-items: flex-start;">
+                            <div style="width: 40px; height: 40px; background: var(--primary); border-radius: 8px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                                    <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/>
+                                    <polyline points="17 6 23 6 23 12"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 style="margin-bottom: 0.25rem;">Спрос и ликвидность</h4>
+                                <p style="color: var(--gray-600); margin: 0; font-size: 0.9375rem;">
+                                    Популярные модели продаются быстрее — за них мы готовы платить больше.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <!-- Checklist card -->
+                    <div style="background: var(--gray-100); border-radius: 16px; padding: 2rem;">
+                        <h3 style="margin-bottom: 1.5rem;">Что нужно для сдачи техники</h3>
+
+                        <div style="display: grid; gap: 1rem;">
+                            <div style="display: flex; align-items: center; gap: 0.75rem;">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2">
+                                    <polyline points="20 6 9 17 4 12"/>
+                                </svg>
+                                <span><strong>Устройство</strong> — само устройство для оценки</span>
+                            </div>
+
+                            <div style="display: flex; align-items: center; gap: 0.75rem;">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2">
+                                    <polyline points="20 6 9 17 4 12"/>
+                                </svg>
+                                <span><strong>Паспорт</strong> — для оформления договора</span>
+                            </div>
+
+                            <div style="display: flex; align-items: center; gap: 0.75rem;">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--gray-400)" stroke-width="2">
+                                    <polyline points="20 6 9 17 4 12"/>
+                                </svg>
+                                <span style="color: var(--gray-600);"><strong>Зарядка</strong> — если есть (влияет на цену)</span>
+                            </div>
+
+                            <div style="display: flex; align-items: center; gap: 0.75rem;">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--gray-400)" stroke-width="2">
+                                    <polyline points="20 6 9 17 4 12"/>
+                                </svg>
+                                <span style="color: var(--gray-600);"><strong>Коробка и документы</strong> — по возможности</span>
+                            </div>
+                        </div>
+
+                        <div style="margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid var(--gray-300);">
+                            <p style="font-size: 0.875rem; color: var(--gray-600); margin: 0;">
+                                Проверки по базам IMEI/серийников проводятся бесплатно в момент оценки
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bonuses Section -->
+    <section class="section cta-parallax" style="background-image: url('img/14.jpg');">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" style="color: white;">Бонусы при сдаче техники</h2>
+            </div>
+
+            <div class="bonuses-grid">
+                <div class="bonus-card">
+                    <div class="bonus-icon">🎁</div>
+                    <h4>+3% к цене</h4>
+                    <p>При привозе техники сегодня. Бонус действует 24 часа от момента записи.</p>
+                </div>
+
+                <div class="bonus-card">
+                    <div class="bonus-icon">🚚</div>
+                    <h4>Компенсация доставки</h4>
+                    <p>До 400₽ за мелкую технику, до 800₽ за крупногабарит — при совершении сделки.</p>
+                </div>
+
+                <div class="bonus-card">
+                    <div class="bonus-icon">⏰</div>
+                    <h4>Слоты без очереди</h4>
+                    <p>Для крупногабарита: 11:00-13:00 и 17:00-19:00. Помощь с разгрузкой.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Form Section -->
+    <section class="section" id="form">
+        <div class="container">
+            <div class="ts-grid" style="gap: 3rem;">
+                <div>
+                    <h2 class="section-title">Записаться на оценку</h2>
+                    <p style="color: var(--gray-600); margin-bottom: 2rem;">
+                        Оставьте заявку — мы перезвоним в течение 15 минут для подтверждения.
+                        Запись не обязательна, но поможет сократить время ожидания.
+                    </p>
+
+                    <div style="display: grid; gap: 1rem;">
+                        <div style="display: flex; align-items: center; gap: 0.75rem;">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"/>
+                            </svg>
+                            <span>Перезвоним за 15 минут</span>
+                        </div>
+                        <div style="display: flex; align-items: center; gap: 0.75rem;">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"/>
+                            </svg>
+                            <span>Подберём удобное время</span>
+                        </div>
+                        <div style="display: flex; align-items: center; gap: 0.75rem;">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"/>
+                            </svg>
+                            <span>Ответим на все вопросы</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <form class="form" id="evaluationForm" style="background: var(--gray-100); padding: 2rem; border-radius: 16px;">
+                        <div class="form-group">
+                            <label class="form-label" for="name">Ваше имя *</label>
+                            <input type="text" class="form-input" id="name" name="name" placeholder="Александр" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label" for="phone">Телефон *</label>
+                            <input type="tel" class="form-input" id="phone" name="phone" placeholder="+7 (999) 123-45-67" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label" for="device">Что хотите сдать *</label>
+                            <select class="form-select" id="device" name="device" required>
+                                <option value="">Выберите категорию</option>
+                                <option value="smartphone">Смартфон</option>
+                                <option value="laptop">Ноутбук</option>
+                                <option value="computer">Компьютер</option>
+                                <option value="tv">Телевизор</option>
+                                <option value="console">Игровая приставка</option>
+                                <option value="tool">Электроинструмент</option>
+                                <option value="appliance">Бытовая техника</option>
+                                <option value="other">Другое</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label" for="comment">Комментарий</label>
+                            <textarea class="form-textarea" id="comment" name="comment" placeholder="Модель, состояние, комплектация..." rows="3"></textarea>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label">Магазин *</label>
+                            <div style="display: grid; gap: 0.75rem;">
+                                <label style="display: flex; align-items: center; gap: 0.75rem; cursor: pointer;">
+                                    <input type="radio" name="store" value="engelsa" required style="width: 18px; height: 18px; accent-color: var(--primary);">
+                                    <span>ул. Энгельса, 15</span>
+                                </label>
+                                <label style="display: flex; align-items: center; gap: 0.75rem; cursor: pointer;">
+                                    <input type="radio" name="store" value="torgovaya" style="width: 18px; height: 18px; accent-color: var(--primary);">
+                                    <span>ул. Торговая, 59а</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="form-checkbox">
+                            <input type="checkbox" id="consent" name="consent" required>
+                            <label for="consent">
+                                Я согласен на <a href="#">обработку персональных данных</a>
+                            </label>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-lg w-100 mt-3">
+                            Записаться на оценку
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section" style="background: var(--gray-100);">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Вопросы о скупке</h2>
+            </div>
+
+            <div class="faq-list">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        Почему вы не называете цену по телефону?
+                        <span class="faq-icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="6 9 12 15 18 9"/>
+                            </svg>
+                        </span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            Потому что честная цена возможна только после диагностики. По фото и описанию невозможно
+                            оценить реальное состояние устройства. Мы не хотим давать ложных ожиданий и потом разочаровывать.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        Сколько времени занимает оценка?
+                        <span class="faq-icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="6 9 12 15 18 9"/>
+                            </svg>
+                        </span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            Для мелкой техники (смартфоны, ноутбуки) — 10-15 минут.
+                            Для крупногабарита (стиральные машины, холодильники) — 20-25 минут.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        Можно ли оставить технику на бронь?
+                        <span class="faq-icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="6 9 12 15 18 9"/>
+                            </svg>
+                        </span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            Да. После оценки цена действует 24 часа. Для гарантированной брони — возвратный депозит 500₽,
+                            который вернётся при отказе от сделки.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        Принимаете ли нерабочую технику?
+                        <span class="faq-icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="6 9 12 15 18 9"/>
+                            </svg>
+                        </span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            Да, принимаем технику в любом состоянии — рабочую, с дефектами и на запчасти.
+                            Цена будет ниже, но мы готовы рассмотреть любое предложение.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        Какие документы нужны?
+                        <span class="faq-icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="6 9 12 15 18 9"/>
+                            </svg>
+                        </span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            Только паспорт для оформления акта приёма. Проверка по базам IMEI и серийников
+                            проводится бесплатно в момент оценки.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stores Section -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Где сдать технику</h2>
+                <p class="section-subtitle">
+                    Два магазина в Михайловке — выбирайте удобный
+                </p>
+            </div>
+
+            <div class="stores-grid">
+                <div class="store-card">
+                    <div class="store-image">
+                        <img src="img/1.jpg" alt="Магазин Техносбыт на Энгельса" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="store-info">
+                        <h4>Техносбыт на Энгельса</h4>
+                        <div class="store-address">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                <circle cx="12" cy="10" r="3"/>
+                            </svg>
+                            ул. Энгельса, 15
+                        </div>
+                        <div class="store-hours">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"/>
+                                <polyline points="12 6 12 12 16 14"/>
+                            </svg>
+                            Ежедневно 9:00 — 19:00
+                        </div>
+                        <div class="store-actions">
+                            <a href="tel:+78442000001" class="btn btn-sm btn-primary">Позвонить</a>
+                            <a href="https://yandex.ru/maps/-/CDxXrV" target="_blank" class="btn btn-sm btn-outline">Маршрут</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="store-card">
+                    <div class="store-image">
+                        <img src="img/3.jpg" alt="Магазин Техносбыт на Торговой" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="store-info">
+                        <h4>Техносбыт на Торговой</h4>
+                        <div class="store-address">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                <circle cx="12" cy="10" r="3"/>
+                            </svg>
+                            ул. Торговая, 59а
+                        </div>
+                        <div class="store-hours">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"/>
+                                <polyline points="12 6 12 12 16 14"/>
+                            </svg>
+                            Ежедневно 9:00 — 19:00
+                        </div>
+                        <div class="store-actions">
+                            <a href="tel:+78442000002" class="btn btn-sm btn-primary">Позвонить</a>
+                            <a href="https://yandex.ru/maps/-/CDxXrV" target="_blank" class="btn btn-sm btn-outline">Маршрут</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo">Техно<span>Сбыт</span></div>
+                    <p class="footer-desc">
+                        Покупка, продажа и честная оценка б/у техники в Михайловке.
+                        Работаем с 2008 года.
+                    </p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="VK">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M15.684 0H8.316C1.592 0 0 1.592 0 8.316v7.368C0 22.408 1.592 24 8.316 24h7.368C22.408 24 24 22.408 24 15.684V8.316C24 1.592 22.408 0 15.684 0zm3.692 17.123h-1.744c-.66 0-.864-.525-2.05-1.727-1.033-1-1.49-1.135-1.744-1.135-.356 0-.458.102-.458.593v1.575c0 .424-.135.678-1.253.678-1.846 0-3.896-1.118-5.335-3.202C4.624 10.857 4 8.684 4 8.312c0-.254.102-.491.593-.491h1.744c.44 0 .61.203.78.678.847 2.455 2.27 4.607 2.86 4.607.22 0 .322-.102.322-.66V9.721c-.068-1.186-.695-1.287-.695-1.71 0-.203.17-.407.44-.407h2.744c.373 0 .508.203.508.643v3.473c0 .372.17.508.271.508.22 0 .407-.136.813-.542 1.254-1.406 2.151-3.574 2.151-3.574.119-.254.322-.491.763-.491h1.744c.525 0 .644.27.525.643-.22 1.017-2.354 4.031-2.354 4.031-.186.305-.254.44 0 .78.186.254.796.779 1.203 1.253.745.847 1.32 1.558 1.473 2.05.17.49-.085.744-.576.744z"/>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Telegram">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="footer-title">Навигация</h4>
+                    <ul class="footer-links">
+                        <li><a href="skupka.html">Скупка техники</a></li>
+                        <li><a href="techno-select.html">TechnoSelect</a></li>
+                        <li><a href="dostavka.html">Доставка</a></li>
+                        <li><a href="garantiya.html">Гарантия</a></li>
+                        <li><a href="otzyvy.html">Отзывы</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="footer-title">Информация</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html">О компании</a></li>
+                        <li><a href="kontakty.html">Контакты</a></li>
+                        <li><a href="#">Политика конфиденциальности</a></li>
+                        <li><a href="#">Пользовательское соглашение</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="footer-title">Контакты</h4>
+                    <div class="footer-contact-item">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                        </svg>
+                        <a href="tel:+78442000000">8 (844) 200-00-00</a>
+                    </div>
+                    <div class="footer-contact-item">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                            <polyline points="22,6 12,13 2,6"/>
+                        </svg>
+                        <a href="mailto:info@tehnosbyt.ru">info@tehnosbyt.ru</a>
+                    </div>
+                    <div class="footer-contact-item">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                            <circle cx="12" cy="10" r="3"/>
+                        </svg>
+                        <span>г. Михайловка, Волгоградская обл.</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2008–2025 Техносбыт. ИП Гуляев А.Г.</p>
+                <div class="footer-legal">
+                    <a href="#">Политика конфиденциальности</a>
+                    <a href="#">Оферта</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Telegram Widget -->
+    <a href="https://t.me/tehnosbyt" target="_blank" class="telegram-widget" aria-label="Написать в Telegram">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+        </svg>
+        <span class="telegram-tooltip">Написать в Telegram</span>
+    </a>
+
+    <!-- Mobile Phone Widget -->
+    <div class="widget-phone-mobile">
+        <a href="tel:+78442000000" class="btn btn-primary">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+            Позвонить
+        </a>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/script.js"></script>
+</body>
+</html>

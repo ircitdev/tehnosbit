@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Отзывы клиентов магазина Техносбыт. Реальные истории о покупке, продаже и TechnoSelect. 500+ отзывов, средняя оценка 4.8.">
+    <meta name="keywords" content="Техносбыт отзывы, отзывы покупателей, Михайловка, комиссионный магазин">
+    <title>Отзывы клиентов — Техносбыт | Михайловка</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-inner">
+                <a href="index.html" class="logo">
+                    <span class="logo-text">Техносбыт</span>
+                    <span class="logo-badge">17 лет</span>
+                </a>
+                <nav class="nav">
+                    <ul class="nav-list">
+                        <li><a href="catalog.html">Каталог</a></li>
+                        <li><a href="skupka.html">Скупка</a></li>
+                        <li><a href="techno-select.html">TechnoSelect</a></li>
+                        <li><a href="dostavka.html">Доставка</a></li>
+                        <li><a href="garantiya.html">Гарантия</a></li>
+                        <li><a href="otzyvy.html" class="active">Отзывы</a></li>
+                        <li><a href="about.html">О нас</a></li>
+                        <li><a href="kontakty.html">Контакты</a></li>
+                    </ul>
+                </nav>
+                <div class="header-actions">
+                    <a href="tel:+79991234567" class="header-phone">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                        </svg>
+                        <span>+7 (999) 123-45-67</span>
+                    </a>
+                    <button class="menu-toggle" aria-label="Меню">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="section section-light">
+            <div class="container">
+                <div class="reviews-hero">
+                    <div class="reviews-hero-content">
+                        <h1>Отзывы наших клиентов</h1>
+                        <p class="section-subtitle">Реальные истории от тех, кто уже работал с нами. Покупали, продавали, обменивали — и делятся впечатлениями.</p>
+                    </div>
+                    <div class="reviews-stats">
+                        <div class="reviews-stat">
+                            <div class="reviews-stat-value">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="var(--warning)" stroke="var(--warning)" stroke-width="2">
+                                    <polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26 12,2"/>
+                                </svg>
+                                <span>4.8</span>
+                            </div>
+                            <div class="reviews-stat-label">Средняя оценка</div>
+                        </div>
+                        <div class="reviews-stat">
+                            <div class="reviews-stat-value">500+</div>
+                            <div class="reviews-stat-label">Отзывов</div>
+                        </div>
+                        <div class="reviews-stat">
+                            <div class="reviews-stat-value">50 000+</div>
+                            <div class="reviews-stat-label">Довольных клиентов</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Filters -->
+        <section class="section section-gray" style="padding-top: 2rem; padding-bottom: 2rem;">
+            <div class="container">
+                <div class="reviews-filters">
+                    <button class="filter-btn active" data-filter="all">Все отзывы</button>
+                    <button class="filter-btn" data-filter="buy">Покупка</button>
+                    <button class="filter-btn" data-filter="sell">Скупка</button>
+                    <button class="filter-btn" data-filter="technoselect">TechnoSelect</button>
+                    <button class="filter-btn" data-filter="delivery">Доставка</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reviews Grid -->
+        <section class="section">
+            <div class="container">
+                <div class="reviews-grid" id="reviewsGrid">
+                    <!-- Review 1 -->
+                    <div class="review-card-full" data-category="buy">
+                        <div class="review-header">
+                            <div class="review-avatar">АК</div>
+                            <div class="review-meta">
+                                <h4>Алексей К.</h4>
+                                <span>15 ноября 2024</span>
+                            </div>
+                            <div class="review-badge">Покупка</div>
+                        </div>
+                        <div class="review-stars">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26 12,2"/></svg>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26 12,2"/></svg>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26 12,2"/></svg>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26 12,2"/></svg>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26 12,2"/></svg>
+                        </div>
+                        <div class="review-text">
+                            <p>Брал iPhone 13 Pro — состояние идеальное, как из магазина. Показали всю диагностику, проверили при мне. Цена на 25% ниже, чем в салоне. Гарантия 3 месяца. Рекомендую!</p>
+                        </div>
+                        <div class="review-product">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="5" y="2" width="14" height="20" rx="2" ry="2"/>
+                                <line x1="12" y1="18" x2="12.01" y2="18"/>
+                            </svg>
+                            <span>iPhone 13 Pro 256GB</span>
+                        </div>
+                    </div>
+
+                    <!-- Review 2 -->
+                    <div class="review-card-full" data-category="sell">
+                        <div class="review-header">
+                            <div class="review-avatar">МП</div>
+                            <div class="review-meta">
+                                <h4>Мария П.</h4>
+                                <span>12 ноября 2024</span>
+                            </div>
+                            <div class="review-badge review-badge-sell">Скупка</div>
+                        </div>
+                        <div class="review-stars">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26 12,2"/></svg>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26 12,2"/></svg>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26 12,2"/></svg>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26 12,2"/></svg>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26 12,2"/></svg>
+                        </div>
+                        <div class="review-text">
+                            <p>Сдавала старый ноутбук. Ожидала копейки, а получила достойную сумму! Всё прозрачно: показали как проверяют, объяснили за что снижают цену. Деньги выдали за 15 минут.</p>
+                        </div>
+                        <div class="review-product">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+                                <line x1="2" y1="20" x2="22" y2="20"/>
+                            </svg>
+                            <span>ASUS VivoBook 15</span>
+                        </div>
+                    </div>
+
+                    <!-- Review 3 -->
+                    <div class="review-card-full" data-category="technoselect">
+                        <div class="review-header">
+                            <div class="review-avatar">ДС</div>
+                            <div class="review-meta">
+                                <h4>Дмитрий С.</h4>
+                                <span>8 ноября 2024</span>
+                            </div>
+                            <div class="review-badge review-badge-premium">TechnoSelect</div>
+                        </div>
+                        <div class="review-stars">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26 12,2"/></svg>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26 12,2"/></svg>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26 12,2"/></svg>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26 12,2"/></svg>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26 12,2"/></svg>
+                        </div>
+                        <div class="review-text">
+                            <p>PlayStation 5 из линейки TechnoSelect. Упаковка как в магазине, в комплекте сертификат проверки. Консоль в идеале, гарантия 6 месяцев! Это лучшее предложение на рынке б/у техники.</p>
+                        </div>
+                        <div class="review-product">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="6" width="20" height="12" rx="2"/>
+                                <circle cx="8" cy="12" r="2"/>
+                                <circle cx="16" cy="12" r="2"/>
+                            </svg>
+                            <span>PlayStation 5 Digital</span>
+                        </div>
+                    </div>
+
+                    <!-- Review 4 -->
+                    <div class="review-card-full" data-category="delivery">
+                        <div class="review-header">
+                            <div class="review-avatar">ЕВ</div>
+                            <div class="review-meta">
+                                <h4>Елена В.</h4>
+                                <span>5 ноября 2024</span>
+                            </div>
+                            <div class="review-badge review-badge-delivery">Доставка</div>
+                        </div>
+                        <div class="review-stars">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26 12,2"/></svg>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26 12,2"/></svg>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26 12,2"/></svg>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26 12,2"/></svg>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26 12,2"/></svg>
+                        </div>
+                        <div class="review-text">
+                            <p>Заказывала из Волгограда. Телефон приехал за 2 дня через СДЭК. Упаковка отличная — пупырка, коробка, всё защищено. Проверила при получении — работает идеально!</p>
+                        </div>
+                        <div class="review-product">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="5" y="2" width="14" height="20" rx="2" ry="2"/>
+                                <line x1="12" y1="18" x2="12.01" y2="18"/>
+                            </svg>
+                            <span>Samsung Galaxy S23</span>
+                        </div>
+                    </div>
+
+                    <!-- Review 5 -->
+                    <div class="review-card-full" data-category="buy">
+                        <div class="review-header">
+                            <div class="review-avatar">ИН</div>
+                            <div class="review-meta">
+                                <h4>Игорь Н.</h4>
+                                <span>1 ноября 2024</span>
+                            </div>
+                            <div class="review-badge">Покупка</div>
+                        </div>
+                        <div class="review-stars">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26 12,2"/></svg>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26 12,2"/></svg>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26 12,2"/></svg>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26 12,2"/></svg>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="var(--gray-300)"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26 12,2"/></svg>
+                        </div>
+                        <div class="review-text">
+                            <p>Купил электросамокат Xiaomi. Небольшие следы использования, но работает отлично. За эту цену — отличный вариант для города. Минус звезда за то, что зарядка была не в комплекте, пришлось докупать.</p>
+                        </div>
+                        <div class="review-product">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="5" cy="18" r="3"/>
+                                <circle cx="19" cy="18" r="3"/>
+                                <path d="M5 15V8a4 4 0 0 1 4-4h2"/>
+                                <path d="M19 15V6h-6"/>
+                            </svg>
+                            <span>Xiaomi Electric Scooter 4</span>
+                        </div>
+                    </div>
+
+                    <!-- Review 6 -->
+                    <div class="review-card-full" data-category="sell">
+                        <div class="review-header">
+                            <div class="review-avatar">АБ</div>
+                            <div class="review-meta">
+                                <h4>Анна Б.</h4>
+                                <span>28 октября 2024</span>
+                            </div>
+                            <div class="review-badge review-badge-sell">Скупка</div>
+                        </div>
+                        <div class="review-stars">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26 12,2"/></svg>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26 12,2"/></svg>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26 12,2"/></svg>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26 12,2"/></svg>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26 12,2"/></svg>
+                        </div>
+                        <div class="review-text">
+                            <p>Продала сразу несколько вещей: телевизор, планшет и фен. За всё дали хорошую цену. Понравилось, что не торгуются в минус — сразу называют честную цену. Буду обращаться ещё!</p>
+                        </div>
+                    </div>
+
+                    <!-- Review 7 -->
+                    <div class="review-card-full" data-category="technoselect">
+                        <div class="review-header">
+                            <div class="review-avatar">ВМ</div>
+                            <div class="review-meta">
+                                <h4>Виктор М.</h4>
+                                <span>25 октября 2024</span>
+                            </div>
+                            <div class="review-badge review-badge-premium">TechnoSelect</div>
+                        </div>
+                        <div class="review-stars">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26 12,2"/></svg>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26 12,2"/></svg>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26 12,2"/></svg>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26 12,2"/></svg>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26 12,2"/></svg>
+                        </div>
+                        <div class="review-text">
+                            <p>MacBook Pro из TechnoSelect — это космос! Ноутбуку год, а выглядит на все 100. Батарея держит как новая, проверили все функции при мне. Сертификат, красивая упаковка. Стоит своих денег.</p>
+                        </div>
+                        <div class="review-product">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+                                <line x1="2" y1="20" x2="22" y2="20"/>
+                            </svg>
+                            <span>MacBook Pro 14" M2</span>
+                        </div>
+                    </div>
+
+                    <!-- Review 8 -->
+                    <div class="review-card-full" data-category="buy">
+                        <div class="review-header">
+                            <div class="review-avatar">ОК</div>
+                            <div class="review-meta">
+                                <h4>Ольга К.</h4>
+                                <span>20 октября 2024</span>
+                            </div>
+                            <div class="review-badge">Покупка</div>
+                        </div>
+                        <div class="review-stars">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26 12,2"/></svg>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26 12,2"/></svg>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26 12,2"/></svg>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26 12,2"/></svg>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26 12,2"/></svg>
+                        </div>
+                        <div class="review-text">
+                            <p>Покупала робот-пылесос в подарок маме. Консультант подобрал оптимальную модель под бюджет. Техника работает отлично уже 3 месяца. Спасибо за помощь в выборе!</p>
+                        </div>
+                        <div class="review-product">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"/>
+                                <circle cx="12" cy="12" r="3"/>
+                            </svg>
+                            <span>Xiaomi Robot Vacuum S10</span>
+                        </div>
+                    </div>
+
+                    <!-- Review 9 -->
+                    <div class="review-card-full" data-category="sell">
+                        <div class="review-header">
+                            <div class="review-avatar">СТ</div>
+                            <div class="review-meta">
+                                <h4>Сергей Т.</h4>
+                                <span>15 октября 2024</span>
+                            </div>
+                            <div class="review-badge review-badge-sell">Скупка</div>
+                        </div>
+                        <div class="review-stars">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26 12,2"/></svg>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26 12,2"/></svg>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26 12,2"/></svg>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26 12,2"/></svg>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26 12,2"/></svg>
+                        </div>
+                        <div class="review-text">
+                            <p>Сдал профессиональный перфоратор Bosch. Нигде больше не брали, а тут оценили и купили. Цена справедливая. Приятно работать с профессионалами, которые понимают в технике.</p>
+                        </div>
+                        <div class="review-product">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+                            </svg>
+                            <span>Bosch GBH 2-26 DRE</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Load More -->
+                <div class="reviews-load-more">
+                    <button class="btn btn-outline btn-lg">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="1,4 1,10 7,10"/>
+                            <path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"/>
+                        </svg>
+                        Загрузить ещё
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Leave Review Section -->
+        <section class="section section-gray">
+            <div class="container">
+                <div class="leave-review-wrapper">
+                    <div class="leave-review-info">
+                        <h2>Оставьте свой отзыв</h2>
+                        <p>Ваше мнение важно для нас! Расскажите о своём опыте работы с Техносбыт — это поможет другим клиентам сделать выбор.</p>
+
+                        <div class="leave-review-platforms">
+                            <p>Также вы можете оставить отзыв на:</p>
+                            <div class="platforms-list">
+                                <a href="#" target="_blank" class="platform-link">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M21.35 11.1h-9.17v2.73h6.51c-.33 3.81-3.5 5.44-6.5 5.44-3.84 0-7.1-3.11-7.1-7.27s3.25-7.27 7.1-7.27c2.78 0 4.4 1.56 4.4 1.56l1.89-1.97S16.15 2 12.19 2C6.42 2 2 6.8 2 12s4.42 10 10.19 10c5.82 0 9.84-4.01 9.84-9.97 0-1.52-.28-.93-.68-.93z"/>
+                                    </svg>
+                                    Google
+                                </a>
+                                <a href="#" target="_blank" class="platform-link">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1.41 16.09V5.91l1.41 1.41 1.41-1.41v12.18l-1.41-1.41-1.41 1.41z"/>
+                                    </svg>
+                                    Яндекс
+                                </a>
+                                <a href="#" target="_blank" class="platform-link">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M12 2c5.514 0 10 4.486 10 10s-4.486 10-10 10-10-4.486-10-10 4.486-10 10-10zm0-2c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm-2 8c0 .557-.447 1.008-1 1.008s-1-.45-1-1.008c0-.557.447-1.008 1-1.008s1 .452 1 1.008zm0 2h-2v6h2v-6zm3 0h-2v6h2v-3.5c0-1.5 2-1.5 2 0v3.5h2v-4c0-2.5-3-2.5-4-.5v-.5z"/>
+                                    </svg>
+                                    2ГИС
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <form class="leave-review-form" id="reviewForm">
+                        <div class="form-group">
+                            <label for="reviewName">Ваше имя <span class="required">*</span></label>
+                            <input type="text" id="reviewName" name="name" placeholder="Как вас зовут?" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Оценка <span class="required">*</span></label>
+                            <div class="rating-select">
+                                <input type="radio" name="rating" value="5" id="star5" required>
+                                <label for="star5">
+                                    <svg width="24" height="24" viewBox="0 0 24 24"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26 12,2"/></svg>
+                                </label>
+                                <input type="radio" name="rating" value="4" id="star4">
+                                <label for="star4">
+                                    <svg width="24" height="24" viewBox="0 0 24 24"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26 12,2"/></svg>
+                                </label>
+                                <input type="radio" name="rating" value="3" id="star3">
+                                <label for="star3">
+                                    <svg width="24" height="24" viewBox="0 0 24 24"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26 12,2"/></svg>
+                                </label>
+                                <input type="radio" name="rating" value="2" id="star2">
+                                <label for="star2">
+                                    <svg width="24" height="24" viewBox="0 0 24 24"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26 12,2"/></svg>
+                                </label>
+                                <input type="radio" name="rating" value="1" id="star1">
+                                <label for="star1">
+                                    <svg width="24" height="24" viewBox="0 0 24 24"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26 12,2"/></svg>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="reviewType">Тип обращения</label>
+                            <select id="reviewType" name="type">
+                                <option value="">Выберите</option>
+                                <option value="buy">Покупка</option>
+                                <option value="sell">Скупка</option>
+                                <option value="technoselect">TechnoSelect</option>
+                                <option value="delivery">Доставка</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="reviewText">Ваш отзыв <span class="required">*</span></label>
+                            <textarea id="reviewText" name="text" rows="4" placeholder="Расскажите о вашем опыте..." required></textarea>
+                        </div>
+
+                        <div class="form-group form-group-checkbox">
+                            <input type="checkbox" id="reviewConsent" name="consent" required>
+                            <label for="reviewConsent">
+                                Согласен на <a href="privacy.html" target="_blank">обработку персональных данных</a> и публикацию отзыва
+                            </label>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-lg btn-full">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="22" y1="2" x2="11" y2="13"/>
+                                <polygon points="22,2 15,22 11,13 2,9 22,2"/>
+                            </svg>
+                            Отправить отзыв
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="section section-dark">
+            <div class="container">
+                <div class="cta-block">
+                    <h2>Готовы стать нашим клиентом?</h2>
+                    <p>Приходите в магазин или свяжитесь с нами — поможем с покупкой или продажей техники!</p>
+                    <div class="cta-buttons">
+                        <a href="kontakty.html" class="btn btn-primary btn-lg">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                <circle cx="12" cy="10" r="3"/>
+                            </svg>
+                            Контакты
+                        </a>
+                        <a href="https://t.me/tehnosbyt" target="_blank" class="btn btn-outline-light btn-lg">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+                            </svg>
+                            Написать в Telegram
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <a href="index.html" class="logo">
+                        <span class="logo-text">Техносбыт</span>
+                    </a>
+                    <p>Комиссионный магазин техники в Михайловке. Покупка, продажа и обмен с 2007 года.</p>
+                    <div class="footer-social">
+                        <a href="https://t.me/tehnosbyt" target="_blank" aria-label="Telegram">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+                            </svg>
+                        </a>
+                        <a href="https://vk.com/tehnosbyt" target="_blank" aria-label="ВКонтакте">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M15.684 0H8.316C1.592 0 0 1.592 0 8.316v7.368C0 22.408 1.592 24 8.316 24h7.368C22.408 24 24 22.408 24 15.684V8.316C24 1.592 22.408 0 15.684 0zm3.692 17.123h-1.744c-.66 0-.864-.525-2.05-1.727-1.033-1-1.49-1.135-1.744-1.135-.356 0-.458.102-.458.593v1.575c0 .424-.135.678-1.253.678-1.846 0-3.896-1.12-5.339-3.202-2.17-3.048-2.763-5.331-2.763-5.798 0-.254.102-.491.593-.491h1.744c.44 0 .61.203.78.678.863 2.49 2.303 4.675 2.896 4.675.22 0 .322-.102.322-.66V9.721c-.068-1.186-.695-1.287-.695-1.71 0-.203.17-.407.44-.407h2.744c.373 0 .508.203.508.643v3.473c0 .372.17.508.271.508.22 0 .407-.136.813-.542 1.254-1.406 2.151-3.574 2.151-3.574.119-.254.322-.491.763-.491h1.744c.525 0 .644.27.525.643-.22 1.017-2.354 4.031-2.354 4.031-.186.305-.254.44 0 .78.186.254.796.779 1.203 1.253.745.847 1.32 1.558 1.473 2.05.17.49-.085.744-.576.744z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-nav">
+                    <h4>Навигация</h4>
+                    <ul>
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="skupka.html">Скупка техники</a></li>
+                        <li><a href="techno-select.html">TechnoSelect</a></li>
+                        <li><a href="otzyvy.html">Отзывы</a></li>
+                        <li><a href="about.html">О нас</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-nav">
+                    <h4>Информация</h4>
+                    <ul>
+                        <li><a href="dostavka.html">Доставка</a></li>
+                        <li><a href="garantiya.html">Гарантия</a></li>
+                        <li><a href="kontakty.html">Контакты</a></li>
+                        <li><a href="privacy.html">Политика конфиденциальности</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-contacts">
+                    <h4>Контакты</h4>
+                    <ul>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                            </svg>
+                            <a href="tel:+79991234567">+7 (999) 123-45-67</a>
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                <circle cx="12" cy="10" r="3"/>
+                            </svg>
+                            <span>г. Михайловка, ул. Ленина, 123</span>
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"/>
+                                <polyline points="12,6 12,12 16,14"/>
+                            </svg>
+                            <span>Пн-Сб: 9:00–19:00</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2007–2024 Техносбыт. Все права защищены.</p>
+                <p>ИП Иванов И.И. ИНН 123456789012 ОГРНИП 123456789012345</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Telegram Widget -->
+    <a href="https://t.me/tehnosbyt" target="_blank" class="telegram-widget" aria-label="Написать в Telegram">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+        </svg>
+        <span class="telegram-tooltip">Написать в Telegram</span>
+    </a>
+
+    <!-- Mobile Phone Widget -->
+    <a href="tel:+79991234567" class="phone-widget" aria-label="Позвонить">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+        </svg>
+    </a>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

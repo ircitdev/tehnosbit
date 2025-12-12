@@ -1,0 +1,1158 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Документация сайта — Техносбыт</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #DC3545;
+            --primary-dark: #C82333;
+            --gray-50: #f9fafb;
+            --gray-100: #f3f4f6;
+            --gray-200: #e5e7eb;
+            --gray-300: #d1d5db;
+            --gray-500: #6b7280;
+            --gray-600: #4b5563;
+            --gray-700: #374151;
+            --gray-800: #1f2937;
+            --gray-900: #111827;
+            --code-bg: #1e1e1e;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            line-height: 1.7;
+            color: var(--gray-800);
+            background: var(--gray-50);
+        }
+
+        .docs-layout {
+            display: grid;
+            grid-template-columns: 280px 1fr;
+            min-height: 100vh;
+        }
+
+        /* Sidebar */
+        .docs-sidebar {
+            background: var(--gray-900);
+            color: var(--gray-300);
+            padding: 2rem;
+            position: sticky;
+            top: 0;
+            height: 100vh;
+            overflow-y: auto;
+        }
+
+        .docs-logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: white;
+            margin-bottom: 0.5rem;
+        }
+
+        .docs-logo span {
+            color: var(--primary);
+        }
+
+        .docs-version {
+            font-size: 0.75rem;
+            color: var(--gray-500);
+            margin-bottom: 2rem;
+            padding-bottom: 1rem;
+            border-bottom: 1px solid var(--gray-700);
+        }
+
+        .docs-nav-section {
+            margin-bottom: 1.5rem;
+        }
+
+        .docs-nav-title {
+            font-size: 0.75rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: var(--gray-500);
+            margin-bottom: 0.75rem;
+        }
+
+        .docs-nav-list {
+            list-style: none;
+        }
+
+        .docs-nav-list li {
+            margin-bottom: 0.25rem;
+        }
+
+        .docs-nav-list a {
+            display: block;
+            padding: 0.5rem 0.75rem;
+            color: var(--gray-400);
+            text-decoration: none;
+            border-radius: 6px;
+            font-size: 0.9375rem;
+            transition: all 0.15s;
+        }
+
+        .docs-nav-list a:hover {
+            background: rgba(255,255,255,0.05);
+            color: white;
+        }
+
+        .docs-nav-list a.active {
+            background: var(--primary);
+            color: white;
+        }
+
+        /* Main content */
+        .docs-main {
+            padding: 3rem 4rem;
+            max-width: 900px;
+        }
+
+        .docs-header {
+            margin-bottom: 3rem;
+            padding-bottom: 2rem;
+            border-bottom: 1px solid var(--gray-200);
+        }
+
+        .docs-header h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--gray-900);
+            margin-bottom: 1rem;
+        }
+
+        .docs-header p {
+            font-size: 1.125rem;
+            color: var(--gray-600);
+        }
+
+        .docs-section {
+            margin-bottom: 4rem;
+        }
+
+        .docs-section h2 {
+            font-size: 1.75rem;
+            font-weight: 600;
+            color: var(--gray-900);
+            margin-bottom: 1rem;
+            padding-top: 1rem;
+        }
+
+        .docs-section h3 {
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: var(--gray-800);
+            margin: 2rem 0 1rem;
+        }
+
+        .docs-section p {
+            margin-bottom: 1rem;
+            color: var(--gray-700);
+        }
+
+        /* Code blocks */
+        pre {
+            background: var(--code-bg);
+            color: #d4d4d4;
+            padding: 1.5rem;
+            border-radius: 8px;
+            overflow-x: auto;
+            margin: 1rem 0 1.5rem;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.875rem;
+            line-height: 1.6;
+        }
+
+        code {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.875em;
+            background: var(--gray-100);
+            padding: 0.125rem 0.375rem;
+            border-radius: 4px;
+            color: var(--primary-dark);
+        }
+
+        pre code {
+            background: none;
+            padding: 0;
+            color: inherit;
+        }
+
+        /* Syntax highlighting */
+        .token-comment { color: #6a9955; }
+        .token-tag { color: #569cd6; }
+        .token-attr { color: #9cdcfe; }
+        .token-value { color: #ce9178; }
+        .token-selector { color: #d7ba7d; }
+        .token-property { color: #9cdcfe; }
+        .token-function { color: #dcdcaa; }
+        .token-keyword { color: #c586c0; }
+        .token-string { color: #ce9178; }
+
+        /* Tables */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1.5rem 0;
+            font-size: 0.9375rem;
+        }
+
+        th, td {
+            text-align: left;
+            padding: 0.75rem 1rem;
+            border-bottom: 1px solid var(--gray-200);
+        }
+
+        th {
+            background: var(--gray-100);
+            font-weight: 600;
+            color: var(--gray-700);
+        }
+
+        tr:hover {
+            background: var(--gray-50);
+        }
+
+        /* Lists */
+        ul, ol {
+            margin: 1rem 0 1.5rem 1.5rem;
+        }
+
+        li {
+            margin-bottom: 0.5rem;
+            color: var(--gray-700);
+        }
+
+        /* Alerts */
+        .alert {
+            padding: 1rem 1.25rem;
+            border-radius: 8px;
+            margin: 1.5rem 0;
+            display: flex;
+            gap: 0.75rem;
+        }
+
+        .alert-info {
+            background: #eff6ff;
+            border-left: 4px solid #3b82f6;
+        }
+
+        .alert-warning {
+            background: #fffbeb;
+            border-left: 4px solid #f59e0b;
+        }
+
+        .alert-success {
+            background: #f0fdf4;
+            border-left: 4px solid var(--primary);
+        }
+
+        .alert svg {
+            flex-shrink: 0;
+            margin-top: 2px;
+        }
+
+        .alert-content {
+            flex: 1;
+        }
+
+        .alert-title {
+            font-weight: 600;
+            margin-bottom: 0.25rem;
+        }
+
+        /* File tree */
+        .file-tree {
+            background: var(--gray-100);
+            padding: 1.5rem;
+            border-radius: 8px;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.875rem;
+            margin: 1rem 0 1.5rem;
+        }
+
+        .file-tree-item {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.25rem 0;
+        }
+
+        .file-tree-item.folder {
+            color: var(--primary-dark);
+            font-weight: 500;
+        }
+
+        .file-tree-item.indent-1 { padding-left: 1.5rem; }
+        .file-tree-item.indent-2 { padding-left: 3rem; }
+
+        /* Color swatches */
+        .color-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 1rem;
+            margin: 1rem 0 1.5rem;
+        }
+
+        .color-card {
+            border-radius: 8px;
+            overflow: hidden;
+            border: 1px solid var(--gray-200);
+        }
+
+        .color-swatch {
+            height: 80px;
+        }
+
+        .color-info {
+            padding: 0.75rem;
+            background: white;
+        }
+
+        .color-name {
+            font-weight: 600;
+            font-size: 0.875rem;
+            margin-bottom: 0.25rem;
+        }
+
+        .color-value {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.75rem;
+            color: var(--gray-500);
+        }
+
+        /* Component preview */
+        .component-preview {
+            border: 1px solid var(--gray-200);
+            border-radius: 8px;
+            overflow: hidden;
+            margin: 1rem 0 1.5rem;
+        }
+
+        .preview-header {
+            background: var(--gray-100);
+            padding: 0.75rem 1rem;
+            border-bottom: 1px solid var(--gray-200);
+            font-size: 0.875rem;
+            font-weight: 500;
+            color: var(--gray-600);
+        }
+
+        .preview-body {
+            padding: 2rem;
+            background: white;
+        }
+
+        /* Buttons preview */
+        .btn-demo {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.75rem 1.5rem;
+            font-size: 1rem;
+            font-weight: 500;
+            border-radius: 8px;
+            cursor: pointer;
+            border: none;
+            transition: all 0.2s;
+            margin-right: 0.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .btn-primary-demo {
+            background: var(--primary);
+            color: white;
+        }
+
+        .btn-primary-demo:hover {
+            background: var(--primary-dark);
+        }
+
+        .btn-outline-demo {
+            background: transparent;
+            border: 2px solid var(--gray-300);
+            color: var(--gray-700);
+        }
+
+        .btn-outline-demo:hover {
+            border-color: var(--primary);
+            color: var(--primary);
+        }
+
+        /* Badge */
+        .badge-demo {
+            display: inline-block;
+            padding: 0.25rem 0.75rem;
+            font-size: 0.75rem;
+            font-weight: 600;
+            border-radius: 4px;
+            margin-right: 0.5rem;
+        }
+
+        .badge-primary { background: var(--primary); color: white; }
+        .badge-gray { background: var(--gray-600); color: white; }
+        .badge-warning { background: #f59e0b; color: var(--gray-900); }
+
+        /* Responsive */
+        @media (max-width: 1024px) {
+            .docs-layout {
+                grid-template-columns: 1fr;
+            }
+
+            .docs-sidebar {
+                position: relative;
+                height: auto;
+            }
+
+            .docs-main {
+                padding: 2rem;
+            }
+        }
+
+        /* Scroll to section */
+        [id] {
+            scroll-margin-top: 2rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="docs-layout">
+        <!-- Sidebar -->
+        <aside class="docs-sidebar">
+            <div class="docs-logo">Техно<span>сбыт</span></div>
+            <div class="docs-version">Документация v1.0.0</div>
+
+            <nav>
+                <div class="docs-nav-section">
+                    <div class="docs-nav-title">Начало работы</div>
+                    <ul class="docs-nav-list">
+                        <li><a href="#overview" class="active">Обзор проекта</a></li>
+                        <li><a href="#structure">Структура файлов</a></li>
+                        <li><a href="#install">Установка</a></li>
+                    </ul>
+                </div>
+
+                <div class="docs-nav-section">
+                    <div class="docs-nav-title">Стили</div>
+                    <ul class="docs-nav-list">
+                        <li><a href="#colors">Цвета</a></li>
+                        <li><a href="#typography">Типографика</a></li>
+                        <li><a href="#buttons">Кнопки</a></li>
+                        <li><a href="#forms">Формы</a></li>
+                        <li><a href="#grid">Сетка</a></li>
+                    </ul>
+                </div>
+
+                <div class="docs-nav-section">
+                    <div class="docs-nav-title">Компоненты</div>
+                    <ul class="docs-nav-list">
+                        <li><a href="#header">Header</a></li>
+                        <li><a href="#cards">Карточки</a></li>
+                        <li><a href="#faq">FAQ аккордеон</a></li>
+                        <li><a href="#widgets">Виджеты</a></li>
+                        <li><a href="#footer">Footer</a></li>
+                    </ul>
+                </div>
+
+                <div class="docs-nav-section">
+                    <div class="docs-nav-title">Страницы</div>
+                    <ul class="docs-nav-list">
+                        <li><a href="#pages">Список страниц</a></li>
+                        <li><a href="#seo">SEO настройки</a></li>
+                    </ul>
+                </div>
+
+                <div class="docs-nav-section">
+                    <div class="docs-nav-title">JavaScript</div>
+                    <ul class="docs-nav-list">
+                        <li><a href="#js-modules">Модули</a></li>
+                        <li><a href="#js-forms">Формы</a></li>
+                    </ul>
+                </div>
+
+                <div class="docs-nav-section">
+                    <div class="docs-nav-title">Деплой</div>
+                    <ul class="docs-nav-list">
+                        <li><a href="#deploy">Публикация</a></li>
+                        <li><a href="#checklist">Чек-лист</a></li>
+                    </ul>
+                </div>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="docs-main">
+            <header class="docs-header">
+                <h1>Документация сайта Техносбыт</h1>
+                <p>Полное руководство по структуре, компонентам и настройке сайта комиссионного магазина техники.</p>
+            </header>
+
+            <!-- Overview -->
+            <section class="docs-section" id="overview">
+                <h2>Обзор проекта</h2>
+                <p>Сайт «Техносбыт» — это статический лендинг для комиссионного магазина техники в г. Михайловка. Сайт создан без использования фреймворков, на чистом HTML, CSS и JavaScript.</p>
+
+                <h3>Основные характеристики</h3>
+                <ul>
+                    <li><strong>8 страниц</strong> — полноценная структура без онлайн-каталога</li>
+                    <li><strong>Адаптивная вёрстка</strong> — корректное отображение на всех устройствах</li>
+                    <li><strong>CSS переменные</strong> — лёгкая кастомизация цветов и отступов</li>
+                    <li><strong>Vanilla JavaScript</strong> — без зависимостей, быстрая загрузка</li>
+                    <li><strong>SEO-friendly</strong> — семантическая разметка, мета-теги</li>
+                </ul>
+
+                <div class="alert alert-info">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#3b82f6" stroke-width="2">
+                        <circle cx="12" cy="12" r="10"/>
+                        <line x1="12" y1="16" x2="12" y2="12"/>
+                        <line x1="12" y1="8" x2="12.01" y2="8"/>
+                    </svg>
+                    <div class="alert-content">
+                        <div class="alert-title">Важно</div>
+                        <p>Перед запуском замените placeholder-контент (телефоны, адреса, фото) на реальные данные.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Structure -->
+            <section class="docs-section" id="structure">
+                <h2>Структура файлов</h2>
+                <p>Проект организован следующим образом:</p>
+
+                <div class="file-tree">
+                    <div class="file-tree-item folder">site/</div>
+                    <div class="file-tree-item folder indent-1">css/</div>
+                    <div class="file-tree-item indent-2">styles.css — все стили сайта (~3300 строк)</div>
+                    <div class="file-tree-item folder indent-1">js/</div>
+                    <div class="file-tree-item indent-2">script.js — JavaScript функционал</div>
+                    <div class="file-tree-item folder indent-1">img/</div>
+                    <div class="file-tree-item indent-2">(папка для изображений)</div>
+                    <div class="file-tree-item indent-1">index.html — Главная страница</div>
+                    <div class="file-tree-item indent-1">skupka.html — Скупка техники</div>
+                    <div class="file-tree-item indent-1">techno-select.html — TechnoSelect</div>
+                    <div class="file-tree-item indent-1">kontakty.html — Контакты</div>
+                    <div class="file-tree-item indent-1">otzyvy.html — Отзывы</div>
+                    <div class="file-tree-item indent-1">dostavka.html — Доставка</div>
+                    <div class="file-tree-item indent-1">garantiya.html — Гарантия</div>
+                    <div class="file-tree-item indent-1">about.html — О нас</div>
+                    <div class="file-tree-item indent-1">docs.html — Документация (этот файл)</div>
+                </div>
+            </section>
+
+            <!-- Install -->
+            <section class="docs-section" id="install">
+                <h2>Установка</h2>
+                <p>Сайт не требует сборки или установки зависимостей. Достаточно открыть любой HTML-файл в браузере.</p>
+
+                <h3>Локальный запуск</h3>
+                <p>Для корректной работы рекомендуется использовать локальный сервер:</p>
+
+                <pre><code><span class="token-comment"># С помощью Python</span>
+python -m http.server 8000
+
+<span class="token-comment"># С помощью Node.js (npx)</span>
+npx serve
+
+<span class="token-comment"># VS Code — расширение Live Server</span></code></pre>
+
+                <h3>Подключение шрифтов</h3>
+                <p>Сайт использует шрифт Inter от Google Fonts. Подключение уже настроено в каждом HTML-файле:</p>
+
+                <pre><code><span class="token-tag">&lt;link</span> <span class="token-attr">rel</span>=<span class="token-value">"preconnect"</span> <span class="token-attr">href</span>=<span class="token-value">"https://fonts.googleapis.com"</span><span class="token-tag">&gt;</span>
+<span class="token-tag">&lt;link</span> <span class="token-attr">href</span>=<span class="token-value">"https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"</span> <span class="token-attr">rel</span>=<span class="token-value">"stylesheet"</span><span class="token-tag">&gt;</span></code></pre>
+            </section>
+
+            <!-- Colors -->
+            <section class="docs-section" id="colors">
+                <h2>Цвета</h2>
+                <p>Цветовая палитра определена через CSS переменные в начале файла <code>styles.css</code>:</p>
+
+                <div class="color-grid">
+                    <div class="color-card">
+                        <div class="color-swatch" style="background: #DC3545;"></div>
+                        <div class="color-info">
+                            <div class="color-name">Primary (Красный)</div>
+                            <div class="color-value">--primary: #DC3545</div>
+                        </div>
+                    </div>
+                    <div class="color-card">
+                        <div class="color-swatch" style="background: #C82333;"></div>
+                        <div class="color-info">
+                            <div class="color-name">Primary Dark</div>
+                            <div class="color-value">--primary-dark: #C82333</div>
+                        </div>
+                    </div>
+                    <div class="color-card">
+                        <div class="color-swatch" style="background: #111827;"></div>
+                        <div class="color-info">
+                            <div class="color-name">Gray 900</div>
+                            <div class="color-value">--gray-900: #111827</div>
+                        </div>
+                    </div>
+                    <div class="color-card">
+                        <div class="color-swatch" style="background: #f3f4f6;"></div>
+                        <div class="color-info">
+                            <div class="color-name">Gray 100</div>
+                            <div class="color-value">--gray-100: #f3f4f6</div>
+                        </div>
+                    </div>
+                </div>
+
+                <h3>Изменение цветов</h3>
+                <p>Чтобы изменить основной цвет сайта, отредактируйте переменные в <code>:root</code>:</p>
+
+                <pre><code><span class="token-selector">:root</span> {
+    <span class="token-property">--primary</span>: <span class="token-value">#DC3545</span>;      <span class="token-comment">/* Основной цвет (красный) */</span>
+    <span class="token-property">--primary-dark</span>: <span class="token-value">#C82333</span>; <span class="token-comment">/* Тёмный оттенок */</span>
+    <span class="token-property">--primary-light</span>: <span class="token-value">#E4606D</span>;<span class="token-comment">/* Светлый оттенок */</span>
+
+    <span class="token-comment">/* TechnoSelect - зелёная палитра */</span>
+    <span class="token-property">--ts-primary</span>: <span class="token-value">#7CB342</span>;
+}</code></pre>
+            </section>
+
+            <!-- Typography -->
+            <section class="docs-section" id="typography">
+                <h2>Типографика</h2>
+                <p>Система типографики построена на шрифте Inter с адаптивными размерами.</p>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Элемент</th>
+                            <th>Размер</th>
+                            <th>Вес</th>
+                            <th>CSS класс</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>H1</td>
+                            <td>2.5rem (40px)</td>
+                            <td>800</td>
+                            <td>—</td>
+                        </tr>
+                        <tr>
+                            <td>H2</td>
+                            <td>2rem (32px)</td>
+                            <td>700</td>
+                            <td>—</td>
+                        </tr>
+                        <tr>
+                            <td>H3</td>
+                            <td>1.5rem (24px)</td>
+                            <td>600</td>
+                            <td>—</td>
+                        </tr>
+                        <tr>
+                            <td>H4</td>
+                            <td>1.25rem (20px)</td>
+                            <td>600</td>
+                            <td>—</td>
+                        </tr>
+                        <tr>
+                            <td>Body</td>
+                            <td>1rem (16px)</td>
+                            <td>400</td>
+                            <td>—</td>
+                        </tr>
+                        <tr>
+                            <td>Small</td>
+                            <td>0.875rem (14px)</td>
+                            <td>400</td>
+                            <td>—</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <!-- Buttons -->
+            <section class="docs-section" id="buttons">
+                <h2>Кнопки</h2>
+                <p>Доступны несколько вариантов кнопок:</p>
+
+                <div class="component-preview">
+                    <div class="preview-header">Превью</div>
+                    <div class="preview-body">
+                        <button class="btn-demo btn-primary-demo">Primary Button</button>
+                        <button class="btn-demo btn-outline-demo">Outline Button</button>
+                    </div>
+                </div>
+
+                <pre><code><span class="token-comment">&lt;!-- Primary --&gt;</span>
+<span class="token-tag">&lt;a</span> <span class="token-attr">href</span>=<span class="token-value">"#"</span> <span class="token-attr">class</span>=<span class="token-value">"btn btn-primary"</span><span class="token-tag">&gt;</span>Записаться<span class="token-tag">&lt;/a&gt;</span>
+
+<span class="token-comment">&lt;!-- Outline --&gt;</span>
+<span class="token-tag">&lt;a</span> <span class="token-attr">href</span>=<span class="token-value">"#"</span> <span class="token-attr">class</span>=<span class="token-value">"btn btn-outline"</span><span class="token-tag">&gt;</span>Подробнее<span class="token-tag">&lt;/a&gt;</span>
+
+<span class="token-comment">&lt;!-- Размеры --&gt;</span>
+<span class="token-tag">&lt;a</span> <span class="token-attr">class</span>=<span class="token-value">"btn btn-primary btn-lg"</span><span class="token-tag">&gt;</span>Большая<span class="token-tag">&lt;/a&gt;</span>
+<span class="token-tag">&lt;a</span> <span class="token-attr">class</span>=<span class="token-value">"btn btn-primary btn-sm"</span><span class="token-tag">&gt;</span>Маленькая<span class="token-tag">&lt;/a&gt;</span>
+
+<span class="token-comment">&lt;!-- На всю ширину --&gt;</span>
+<span class="token-tag">&lt;a</span> <span class="token-attr">class</span>=<span class="token-value">"btn btn-primary btn-full"</span><span class="token-tag">&gt;</span>Full Width<span class="token-tag">&lt;/a&gt;</span></code></pre>
+
+                <h3>Классы кнопок</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Класс</th>
+                            <th>Описание</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td><code>.btn</code></td><td>Базовый класс кнопки</td></tr>
+                        <tr><td><code>.btn-primary</code></td><td>Основной стиль (зелёный)</td></tr>
+                        <tr><td><code>.btn-outline</code></td><td>Прозрачная с рамкой</td></tr>
+                        <tr><td><code>.btn-outline-light</code></td><td>Белая рамка (для тёмного фона)</td></tr>
+                        <tr><td><code>.btn-lg</code></td><td>Увеличенный размер</td></tr>
+                        <tr><td><code>.btn-sm</code></td><td>Уменьшенный размер</td></tr>
+                        <tr><td><code>.btn-full</code></td><td>Ширина 100%</td></tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <!-- Forms -->
+            <section class="docs-section" id="forms">
+                <h2>Формы</h2>
+                <p>Стилизация форм применяется автоматически к элементам внутри <code>.contact-form</code>:</p>
+
+                <pre><code><span class="token-tag">&lt;form</span> <span class="token-attr">class</span>=<span class="token-value">"contact-form"</span><span class="token-tag">&gt;</span>
+    <span class="token-tag">&lt;div</span> <span class="token-attr">class</span>=<span class="token-value">"form-group"</span><span class="token-tag">&gt;</span>
+        <span class="token-tag">&lt;label</span> <span class="token-attr">for</span>=<span class="token-value">"name"</span><span class="token-tag">&gt;</span>Имя <span class="token-tag">&lt;span</span> <span class="token-attr">class</span>=<span class="token-value">"required"</span><span class="token-tag">&gt;</span>*<span class="token-tag">&lt;/span&gt;&lt;/label&gt;</span>
+        <span class="token-tag">&lt;input</span> <span class="token-attr">type</span>=<span class="token-value">"text"</span> <span class="token-attr">id</span>=<span class="token-value">"name"</span> <span class="token-attr">required</span><span class="token-tag">&gt;</span>
+    <span class="token-tag">&lt;/div&gt;</span>
+
+    <span class="token-tag">&lt;div</span> <span class="token-attr">class</span>=<span class="token-value">"form-group"</span><span class="token-tag">&gt;</span>
+        <span class="token-tag">&lt;label</span> <span class="token-attr">for</span>=<span class="token-value">"phone"</span><span class="token-tag">&gt;</span>Телефон<span class="token-tag">&lt;/label&gt;</span>
+        <span class="token-tag">&lt;input</span> <span class="token-attr">type</span>=<span class="token-value">"tel"</span> <span class="token-attr">id</span>=<span class="token-value">"phone"</span><span class="token-tag">&gt;</span>
+    <span class="token-tag">&lt;/div&gt;</span>
+
+    <span class="token-tag">&lt;div</span> <span class="token-attr">class</span>=<span class="token-value">"form-group form-group-checkbox"</span><span class="token-tag">&gt;</span>
+        <span class="token-tag">&lt;input</span> <span class="token-attr">type</span>=<span class="token-value">"checkbox"</span> <span class="token-attr">id</span>=<span class="token-value">"consent"</span> <span class="token-attr">required</span><span class="token-tag">&gt;</span>
+        <span class="token-tag">&lt;label</span> <span class="token-attr">for</span>=<span class="token-value">"consent"</span><span class="token-tag">&gt;</span>Согласен на обработку данных<span class="token-tag">&lt;/label&gt;</span>
+    <span class="token-tag">&lt;/div&gt;</span>
+
+    <span class="token-tag">&lt;button</span> <span class="token-attr">type</span>=<span class="token-value">"submit"</span> <span class="token-attr">class</span>=<span class="token-value">"btn btn-primary btn-full"</span><span class="token-tag">&gt;</span>Отправить<span class="token-tag">&lt;/button&gt;</span>
+<span class="token-tag">&lt;/form&gt;</span></code></pre>
+
+                <div class="alert alert-success">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#DC3545" stroke-width="2">
+                        <circle cx="12" cy="12" r="10"/>
+                        <polyline points="9,12 12,15 16,10"/>
+                    </svg>
+                    <div class="alert-content">
+                        <div class="alert-title">Маска телефона</div>
+                        <p>JavaScript автоматически применяет маску +7 (XXX) XXX-XX-XX к полям <code>type="tel"</code>.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Grid -->
+            <section class="docs-section" id="grid">
+                <h2>Сетка</h2>
+                <p>Сайт использует CSS Grid для создания раскладок. Основной контейнер:</p>
+
+                <pre><code><span class="token-selector">.container</span> {
+    <span class="token-property">max-width</span>: <span class="token-value">1280px</span>;
+    <span class="token-property">margin</span>: <span class="token-value">0 auto</span>;
+    <span class="token-property">padding</span>: <span class="token-value">0 1rem</span>;
+}</code></pre>
+
+                <h3>Секции</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Класс</th>
+                            <th>Описание</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td><code>.section</code></td><td>Базовая секция с вертикальными отступами</td></tr>
+                        <tr><td><code>.section-light</code></td><td>Светлый фон (#f9fafb)</td></tr>
+                        <tr><td><code>.section-gray</code></td><td>Серый фон (#f3f4f6)</td></tr>
+                        <tr><td><code>.section-dark</code></td><td>Тёмный градиент</td></tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <!-- Header -->
+            <section class="docs-section" id="header">
+                <h2>Header</h2>
+                <p>Фиксированный header с навигацией и мобильным меню:</p>
+
+                <pre><code><span class="token-tag">&lt;header</span> <span class="token-attr">class</span>=<span class="token-value">"header"</span><span class="token-tag">&gt;</span>
+    <span class="token-tag">&lt;div</span> <span class="token-attr">class</span>=<span class="token-value">"container"</span><span class="token-tag">&gt;</span>
+        <span class="token-tag">&lt;div</span> <span class="token-attr">class</span>=<span class="token-value">"header-inner"</span><span class="token-tag">&gt;</span>
+            <span class="token-tag">&lt;a</span> <span class="token-attr">href</span>=<span class="token-value">"index.html"</span> <span class="token-attr">class</span>=<span class="token-value">"logo"</span><span class="token-tag">&gt;</span>
+                <span class="token-tag">&lt;span</span> <span class="token-attr">class</span>=<span class="token-value">"logo-text"</span><span class="token-tag">&gt;</span>Техносбыт<span class="token-tag">&lt;/span&gt;</span>
+                <span class="token-tag">&lt;span</span> <span class="token-attr">class</span>=<span class="token-value">"logo-badge"</span><span class="token-tag">&gt;</span>17 лет<span class="token-tag">&lt;/span&gt;</span>
+            <span class="token-tag">&lt;/a&gt;</span>
+            <span class="token-tag">&lt;nav</span> <span class="token-attr">class</span>=<span class="token-value">"nav"</span><span class="token-tag">&gt;</span>...<span class="token-tag">&lt;/nav&gt;</span>
+            <span class="token-tag">&lt;div</span> <span class="token-attr">class</span>=<span class="token-value">"header-actions"</span><span class="token-tag">&gt;</span>...<span class="token-tag">&lt;/div&gt;</span>
+        <span class="token-tag">&lt;/div&gt;</span>
+    <span class="token-tag">&lt;/div&gt;</span>
+<span class="token-tag">&lt;/header&gt;</span></code></pre>
+
+                <p>Для активного пункта меню добавьте класс <code>.active</code> к ссылке.</p>
+            </section>
+
+            <!-- Cards -->
+            <section class="docs-section" id="cards">
+                <h2>Карточки</h2>
+                <p>Примеры карточек, используемых на сайте:</p>
+
+                <h3>Карточка магазина</h3>
+                <pre><code><span class="token-tag">&lt;div</span> <span class="token-attr">class</span>=<span class="token-value">"store-card store-card-large"</span><span class="token-tag">&gt;</span>
+    <span class="token-tag">&lt;div</span> <span class="token-attr">class</span>=<span class="token-value">"store-image"</span><span class="token-tag">&gt;</span>...<span class="token-tag">&lt;/div&gt;</span>
+    <span class="token-tag">&lt;div</span> <span class="token-attr">class</span>=<span class="token-value">"store-info"</span><span class="token-tag">&gt;</span>
+        <span class="token-tag">&lt;div</span> <span class="token-attr">class</span>=<span class="token-value">"store-badge"</span><span class="token-tag">&gt;</span>Главный магазин<span class="token-tag">&lt;/div&gt;</span>
+        <span class="token-tag">&lt;h3&gt;</span>Название<span class="token-tag">&lt;/h3&gt;</span>
+        <span class="token-tag">&lt;div</span> <span class="token-attr">class</span>=<span class="token-value">"store-details"</span><span class="token-tag">&gt;</span>...<span class="token-tag">&lt;/div&gt;</span>
+        <span class="token-tag">&lt;div</span> <span class="token-attr">class</span>=<span class="token-value">"store-actions"</span><span class="token-tag">&gt;</span>...<span class="token-tag">&lt;/div&gt;</span>
+    <span class="token-tag">&lt;/div&gt;</span>
+<span class="token-tag">&lt;/div&gt;</span></code></pre>
+
+                <h3>Карточка отзыва</h3>
+                <pre><code><span class="token-tag">&lt;div</span> <span class="token-attr">class</span>=<span class="token-value">"review-card-full"</span> <span class="token-attr">data-category</span>=<span class="token-value">"buy"</span><span class="token-tag">&gt;</span>
+    <span class="token-tag">&lt;div</span> <span class="token-attr">class</span>=<span class="token-value">"review-header"</span><span class="token-tag">&gt;</span>
+        <span class="token-tag">&lt;div</span> <span class="token-attr">class</span>=<span class="token-value">"review-avatar"</span><span class="token-tag">&gt;</span>АК<span class="token-tag">&lt;/div&gt;</span>
+        <span class="token-tag">&lt;div</span> <span class="token-attr">class</span>=<span class="token-value">"review-meta"</span><span class="token-tag">&gt;</span>...<span class="token-tag">&lt;/div&gt;</span>
+        <span class="token-tag">&lt;div</span> <span class="token-attr">class</span>=<span class="token-value">"review-badge"</span><span class="token-tag">&gt;</span>Покупка<span class="token-tag">&lt;/div&gt;</span>
+    <span class="token-tag">&lt;/div&gt;</span>
+    <span class="token-tag">&lt;div</span> <span class="token-attr">class</span>=<span class="token-value">"review-stars"</span><span class="token-tag">&gt;</span>...<span class="token-tag">&lt;/div&gt;</span>
+    <span class="token-tag">&lt;div</span> <span class="token-attr">class</span>=<span class="token-value">"review-text"</span><span class="token-tag">&gt;</span>...<span class="token-tag">&lt;/div&gt;</span>
+<span class="token-tag">&lt;/div&gt;</span></code></pre>
+
+                <h3>Бейджи</h3>
+                <div class="component-preview">
+                    <div class="preview-header">Превью</div>
+                    <div class="preview-body">
+                        <span class="badge-demo badge-primary">Покупка</span>
+                        <span class="badge-demo badge-gray">Скупка</span>
+                        <span class="badge-demo badge-warning">Доставка</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- FAQ -->
+            <section class="docs-section" id="faq">
+                <h2>FAQ аккордеон</h2>
+                <p>Интерактивный аккордеон для часто задаваемых вопросов:</p>
+
+                <pre><code><span class="token-tag">&lt;div</span> <span class="token-attr">class</span>=<span class="token-value">"faq-list"</span><span class="token-tag">&gt;</span>
+    <span class="token-tag">&lt;div</span> <span class="token-attr">class</span>=<span class="token-value">"faq-item"</span><span class="token-tag">&gt;</span>
+        <span class="token-tag">&lt;button</span> <span class="token-attr">class</span>=<span class="token-value">"faq-question"</span><span class="token-tag">&gt;</span>
+            <span class="token-tag">&lt;span&gt;</span>Текст вопроса?<span class="token-tag">&lt;/span&gt;</span>
+            <span class="token-tag">&lt;span</span> <span class="token-attr">class</span>=<span class="token-value">"faq-icon"</span><span class="token-tag">&gt;</span>
+                <span class="token-comment">&lt;!-- SVG chevron --&gt;</span>
+            <span class="token-tag">&lt;/span&gt;</span>
+        <span class="token-tag">&lt;/button&gt;</span>
+        <span class="token-tag">&lt;div</span> <span class="token-attr">class</span>=<span class="token-value">"faq-answer"</span><span class="token-tag">&gt;</span>
+            <span class="token-tag">&lt;div</span> <span class="token-attr">class</span>=<span class="token-value">"faq-answer-inner"</span><span class="token-tag">&gt;</span>
+                <span class="token-tag">&lt;p&gt;</span>Текст ответа.<span class="token-tag">&lt;/p&gt;</span>
+            <span class="token-tag">&lt;/div&gt;</span>
+        <span class="token-tag">&lt;/div&gt;</span>
+    <span class="token-tag">&lt;/div&gt;</span>
+<span class="token-tag">&lt;/div&gt;</span></code></pre>
+
+                <p>JavaScript автоматически добавляет класс <code>.active</code> при клике на вопрос.</p>
+            </section>
+
+            <!-- Widgets -->
+            <section class="docs-section" id="widgets">
+                <h2>Виджеты</h2>
+                <p>Фиксированные виджеты для быстрой связи:</p>
+
+                <h3>Telegram виджет</h3>
+                <pre><code><span class="token-tag">&lt;a</span> <span class="token-attr">href</span>=<span class="token-value">"https://t.me/tehnosbyt"</span> <span class="token-attr">class</span>=<span class="token-value">"telegram-widget"</span><span class="token-tag">&gt;</span>
+    <span class="token-comment">&lt;!-- SVG иконка Telegram --&gt;</span>
+    <span class="token-tag">&lt;span</span> <span class="token-attr">class</span>=<span class="token-value">"telegram-tooltip"</span><span class="token-tag">&gt;</span>Написать в Telegram<span class="token-tag">&lt;/span&gt;</span>
+<span class="token-tag">&lt;/a&gt;</span></code></pre>
+
+                <h3>Мобильный виджет звонка</h3>
+                <pre><code><span class="token-tag">&lt;a</span> <span class="token-attr">href</span>=<span class="token-value">"tel:+79991234567"</span> <span class="token-attr">class</span>=<span class="token-value">"phone-widget"</span><span class="token-tag">&gt;</span>
+    <span class="token-comment">&lt;!-- SVG иконка телефона --&gt;</span>
+<span class="token-tag">&lt;/a&gt;</span></code></pre>
+
+                <p>Виджет звонка отображается только на мобильных устройствах (max-width: 768px).</p>
+            </section>
+
+            <!-- Footer -->
+            <section class="docs-section" id="footer">
+                <h2>Footer</h2>
+                <p>Футер содержит 4 колонки: описание, навигация, информация, контакты.</p>
+
+                <pre><code><span class="token-tag">&lt;footer</span> <span class="token-attr">class</span>=<span class="token-value">"footer"</span><span class="token-tag">&gt;</span>
+    <span class="token-tag">&lt;div</span> <span class="token-attr">class</span>=<span class="token-value">"container"</span><span class="token-tag">&gt;</span>
+        <span class="token-tag">&lt;div</span> <span class="token-attr">class</span>=<span class="token-value">"footer-grid"</span><span class="token-tag">&gt;</span>
+            <span class="token-tag">&lt;div</span> <span class="token-attr">class</span>=<span class="token-value">"footer-about"</span><span class="token-tag">&gt;</span>...<span class="token-tag">&lt;/div&gt;</span>
+            <span class="token-tag">&lt;div</span> <span class="token-attr">class</span>=<span class="token-value">"footer-nav"</span><span class="token-tag">&gt;</span>...<span class="token-tag">&lt;/div&gt;</span>
+            <span class="token-tag">&lt;div</span> <span class="token-attr">class</span>=<span class="token-value">"footer-nav"</span><span class="token-tag">&gt;</span>...<span class="token-tag">&lt;/div&gt;</span>
+            <span class="token-tag">&lt;div</span> <span class="token-attr">class</span>=<span class="token-value">"footer-contacts"</span><span class="token-tag">&gt;</span>...<span class="token-tag">&lt;/div&gt;</span>
+        <span class="token-tag">&lt;/div&gt;</span>
+        <span class="token-tag">&lt;div</span> <span class="token-attr">class</span>=<span class="token-value">"footer-bottom"</span><span class="token-tag">&gt;</span>...<span class="token-tag">&lt;/div&gt;</span>
+    <span class="token-tag">&lt;/div&gt;</span>
+<span class="token-tag">&lt;/footer&gt;</span></code></pre>
+            </section>
+
+            <!-- Pages -->
+            <section class="docs-section" id="pages">
+                <h2>Список страниц</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Файл</th>
+                            <th>Название</th>
+                            <th>Описание</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>index.html</code></td>
+                            <td>Главная</td>
+                            <td>Hero, категории, процесс, TechnoSelect, доверие, отзывы, магазины, FAQ</td>
+                        </tr>
+                        <tr>
+                            <td><code>skupka.html</code></td>
+                            <td>Скупка</td>
+                            <td>Оценка техники, процесс, категории, бонусы, форма записи</td>
+                        </tr>
+                        <tr>
+                            <td><code>techno-select.html</code></td>
+                            <td>TechnoSelect</td>
+                            <td>Премиум-линейка, категории, сравнение, для кого</td>
+                        </tr>
+                        <tr>
+                            <td><code>kontakty.html</code></td>
+                            <td>Контакты</td>
+                            <td>Адреса магазинов, способы связи, форма, карта</td>
+                        </tr>
+                        <tr>
+                            <td><code>otzyvy.html</code></td>
+                            <td>Отзывы</td>
+                            <td>Фильтры, сетка отзывов, форма отзыва</td>
+                        </tr>
+                        <tr>
+                            <td><code>dostavka.html</code></td>
+                            <td>Доставка</td>
+                            <td>Способы доставки, упаковка, страхование, FAQ</td>
+                        </tr>
+                        <tr>
+                            <td><code>garantiya.html</code></td>
+                            <td>Гарантия</td>
+                            <td>Сроки, покрытие, процесс обращения, FAQ</td>
+                        </tr>
+                        <tr>
+                            <td><code>about.html</code></td>
+                            <td>О нас</td>
+                            <td>История, принципы, команда, документы</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <!-- SEO -->
+            <section class="docs-section" id="seo">
+                <h2>SEO настройки</h2>
+                <p>Каждая страница содержит базовые мета-теги:</p>
+
+                <pre><code><span class="token-tag">&lt;head&gt;</span>
+    <span class="token-tag">&lt;meta</span> <span class="token-attr">charset</span>=<span class="token-value">"UTF-8"</span><span class="token-tag">&gt;</span>
+    <span class="token-tag">&lt;meta</span> <span class="token-attr">name</span>=<span class="token-value">"viewport"</span> <span class="token-attr">content</span>=<span class="token-value">"width=device-width, initial-scale=1.0"</span><span class="token-tag">&gt;</span>
+    <span class="token-tag">&lt;meta</span> <span class="token-attr">name</span>=<span class="token-value">"description"</span> <span class="token-attr">content</span>=<span class="token-value">"Описание страницы..."</span><span class="token-tag">&gt;</span>
+    <span class="token-tag">&lt;meta</span> <span class="token-attr">name</span>=<span class="token-value">"keywords"</span> <span class="token-attr">content</span>=<span class="token-value">"ключевые, слова"</span><span class="token-tag">&gt;</span>
+    <span class="token-tag">&lt;title&gt;</span>Заголовок — Техносбыт<span class="token-tag">&lt;/title&gt;</span>
+<span class="token-tag">&lt;/head&gt;</span></code></pre>
+
+                <div class="alert alert-warning">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="2">
+                        <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/>
+                        <line x1="12" y1="9" x2="12" y2="13"/>
+                        <line x1="12" y1="17" x2="12.01" y2="17"/>
+                    </svg>
+                    <div class="alert-content">
+                        <div class="alert-title">Для полного SEO</div>
+                        <p>Добавьте Open Graph теги, микроразметку Schema.org, robots.txt и sitemap.xml перед публикацией.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- JS Modules -->
+            <section class="docs-section" id="js-modules">
+                <h2>JavaScript модули</h2>
+                <p>Файл <code>script.js</code> содержит следующие функции:</p>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Функция</th>
+                            <th>Описание</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><code>initMobileMenu()</code></td>
+                            <td>Мобильное меню (бургер)</td>
+                        </tr>
+                        <tr>
+                            <td><code>initFAQ()</code></td>
+                            <td>FAQ аккордеон</td>
+                        </tr>
+                        <tr>
+                            <td><code>initSmoothScroll()</code></td>
+                            <td>Плавная прокрутка к якорям</td>
+                        </tr>
+                        <tr>
+                            <td><code>initPhoneMask()</code></td>
+                            <td>Маска ввода телефона</td>
+                        </tr>
+                        <tr>
+                            <td><code>initFormValidation()</code></td>
+                            <td>Валидация форм</td>
+                        </tr>
+                        <tr>
+                            <td><code>initReviewsFilter()</code></td>
+                            <td>Фильтрация отзывов</td>
+                        </tr>
+                        <tr>
+                            <td><code>initHeaderScroll()</code></td>
+                            <td>Тень header при скролле</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>Все функции инициализируются автоматически при загрузке страницы через <code>DOMContentLoaded</code>.</p>
+            </section>
+
+            <!-- JS Forms -->
+            <section class="docs-section" id="js-forms">
+                <h2>Обработка форм</h2>
+                <p>Текущая реализация показывает сообщение об успехе без отправки на сервер. Для реальной отправки:</p>
+
+                <pre><code><span class="token-comment">// Замените в initFormValidation():</span>
+<span class="token-keyword">if</span> (isValid) {
+    <span class="token-comment">// Отправка на сервер</span>
+    <span class="token-function">fetch</span>(<span class="token-string">'/api/submit'</span>, {
+        <span class="token-property">method</span>: <span class="token-string">'POST'</span>,
+        <span class="token-property">body</span>: <span class="token-keyword">new</span> <span class="token-function">FormData</span>(form)
+    })
+    .<span class="token-function">then</span>(response => response.<span class="token-function">json</span>())
+    .<span class="token-function">then</span>(data => {
+        <span class="token-function">showFormSuccess</span>(form);
+    })
+    .<span class="token-function">catch</span>(error => {
+        <span class="token-comment">// Обработка ошибки</span>
+    });
+}</code></pre>
+            </section>
+
+            <!-- Deploy -->
+            <section class="docs-section" id="deploy">
+                <h2>Публикация</h2>
+                <p>Сайт можно разместить на любом хостинге статических сайтов:</p>
+
+                <ul>
+                    <li><strong>GitHub Pages</strong> — бесплатный хостинг от GitHub</li>
+                    <li><strong>Netlify</strong> — автоматический деплой с Git</li>
+                    <li><strong>Vercel</strong> — мгновенный деплой</li>
+                    <li><strong>Обычный хостинг</strong> — загрузка через FTP</li>
+                </ul>
+
+                <h3>Пример деплоя на Netlify</h3>
+                <pre><code><span class="token-comment"># 1. Перетащите папку site/ в интерфейс Netlify</span>
+<span class="token-comment"># или</span>
+
+<span class="token-comment"># 2. Через CLI</span>
+npm install -g netlify-cli
+netlify deploy --dir=site --prod</code></pre>
+            </section>
+
+            <!-- Checklist -->
+            <section class="docs-section" id="checklist">
+                <h2>Чек-лист перед запуском</h2>
+                <p>Убедитесь, что всё готово:</p>
+
+                <ul>
+                    <li>Заменены placeholder-телефоны на реальные</li>
+                    <li>Заменены placeholder-адреса на реальные</li>
+                    <li>Добавлены фото магазинов в папку <code>img/</code></li>
+                    <li>Добавлены фото команды</li>
+                    <li>Добавлены фото процесса упаковки</li>
+                    <li>Настроена Яндекс.Карта на странице контактов</li>
+                    <li>Настроена отправка форм на сервер</li>
+                    <li>Создана страница <code>privacy.html</code></li>
+                    <li>Добавлен favicon</li>
+                    <li>Проверена работа на мобильных</li>
+                    <li>Настроена Яндекс.Метрика</li>
+                    <li>Добавлен robots.txt</li>
+                    <li>Добавлен sitemap.xml</li>
+                </ul>
+
+                <div class="alert alert-success">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#DC3545" stroke-width="2">
+                        <circle cx="12" cy="12" r="10"/>
+                        <polyline points="9,12 12,15 16,10"/>
+                    </svg>
+                    <div class="alert-content">
+                        <div class="alert-title">Готово!</div>
+                        <p>После выполнения всех пунктов сайт готов к публикации.</p>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <script>
+        // Подсветка активного пункта меню при скролле
+        document.addEventListener('DOMContentLoaded', function() {
+            const sections = document.querySelectorAll('.docs-section[id]');
+            const navLinks = document.querySelectorAll('.docs-nav-list a');
+
+            function updateActiveLink() {
+                let current = '';
+                sections.forEach(section => {
+                    const sectionTop = section.offsetTop;
+                    if (window.scrollY >= sectionTop - 100) {
+                        current = section.getAttribute('id');
+                    }
+                });
+
+                navLinks.forEach(link => {
+                    link.classList.remove('active');
+                    if (link.getAttribute('href') === '#' + current) {
+                        link.classList.add('active');
+                    }
+                });
+            }
+
+            window.addEventListener('scroll', updateActiveLink);
+            updateActiveLink();
+
+            // Плавный скролл
+            navLinks.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href').slice(1);
+                    const target = document.getElementById(targetId);
+                    if (target) {
+                        target.scrollIntoView({ behavior: 'smooth' });
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>

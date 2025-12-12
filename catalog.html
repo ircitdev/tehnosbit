@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Каталог б/у техники в Техносбыт. Смартфоны, ноутбуки, телевизоры, игровые приставки, инструменты. Проверенная техника с гарантией.">
+    <meta name="keywords" content="купить б/у технику, смартфоны бу, ноутбуки бу, Михайловка, комиссионный магазин">
+    <title>Каталог товаров — Техносбыт | Б/у техника с гарантией</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/styles.css">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <div class="header-inner">
+                <a href="index.html" class="logo">
+                    Техно<span>Сбыт</span>
+                </a>
+
+                <nav class="nav" id="nav">
+                    <ul class="nav-list">
+                        <li><a href="catalog.html" class="nav-link active">Каталог</a></li>
+                        <li><a href="skupka.html" class="nav-link">Скупка</a></li>
+                        <li><a href="techno-select.html" class="nav-link">TechnoSelect</a></li>
+                        <li><a href="dostavka.html" class="nav-link">Доставка</a></li>
+                        <li><a href="garantiya.html" class="nav-link">Гарантия</a></li>
+                        <li><a href="about.html" class="nav-link">О нас</a></li>
+                        <li><a href="kontakty.html" class="nav-link">Контакты</a></li>
+                    </ul>
+
+                    <a href="tel:+78442000000" class="header-phone">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                        </svg>
+                        <span>8 (844) 200-00-00</span>
+                    </a>
+                </nav>
+
+                <button class="menu-toggle" id="menuToggle" aria-label="Меню">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Page Hero -->
+        <section class="section section-light" style="padding: 40px 0;">
+            <div class="container">
+                <div class="page-hero">
+                    <h1>Каталог товаров</h1>
+                    <p class="section-subtitle">Проверенная техника с гарантией. Все товары проходят диагностику перед продажей.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Filters -->
+        <section class="section" style="padding: 20px 0;">
+            <div class="container">
+                <div class="catalog-filters">
+                    <button class="filter-btn filter-btn-super" data-category="super">🔥 SUPER цена</button>
+                    <button class="filter-btn active" data-category="all">Все товары</button>
+                    <button class="filter-btn" data-category="smartphones">Смартфоны</button>
+                    <button class="filter-btn" data-category="laptops">Ноутбуки</button>
+                    <button class="filter-btn" data-category="tv">Телевизоры</button>
+                    <button class="filter-btn" data-category="gaming">Приставки</button>
+                    <button class="filter-btn" data-category="tools">Инструменты</button>
+                    <button class="filter-btn" data-category="appliances">Бытовая техника</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Products Grid -->
+        <section class="section" style="padding: 40px 0 80px;">
+            <div class="container">
+                <div class="products-grid">
+                    <!-- SUPER PRICE -->
+                    <div class="product-card product-card-super" data-category="super">
+                        <div class="product-badge badge-super">🔥 SUPER</div>
+                        <div class="product-image">
+                            <img src="img/iphone15.jpg" alt="iPhone 15 Pro Max">
+                        </div>
+                        <div class="product-info">
+                            <div class="product-category">SUPER цена</div>
+                            <h3 class="product-title">iPhone 15 Pro Max 256Gb</h3>
+                            <div class="product-condition">
+                                <span class="condition-badge condition-excellent">Идеальное</span>
+                                <span class="product-warranty">Гарантия 30 дней</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="price-current">45 000 ₽</span>
+                                <span class="price-old">89 990 ₽</span>
+                            </div>
+                            <a href="https://t.me/tehnosbyt" target="_blank" class="btn btn-primary btn-block">Написать в Telegram</a>
+                        </div>
+                    </div>
+
+                    <div class="product-card product-card-super" data-category="super">
+                        <div class="product-badge badge-super">🔥 SUPER</div>
+                        <div class="product-image">
+                            <img src="img/products/macbook-air.jpg" alt="MacBook Air M1" onerror="this.src='img/placeholder.svg'">
+                        </div>
+                        <div class="product-info">
+                            <div class="product-category">SUPER цена</div>
+                            <h3 class="product-title">MacBook Air M1 256GB</h3>
+                            <div class="product-condition">
+                                <span class="condition-badge condition-good">Отличное</span>
+                                <span class="product-warranty">Гарантия 60 дней</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="price-current">52 990 ₽</span>
+                                <span class="price-old">79 990 ₽</span>
+                            </div>
+                            <a href="https://t.me/tehnosbyt" target="_blank" class="btn btn-primary btn-block">Написать в Telegram</a>
+                        </div>
+                    </div>
+
+                    <div class="product-card product-card-super" data-category="super">
+                        <div class="product-badge badge-super">🔥 SUPER</div>
+                        <div class="product-image">
+                            <img src="img/products/ps5.jpg" alt="PlayStation 5" onerror="this.src='img/placeholder.svg'">
+                        </div>
+                        <div class="product-info">
+                            <div class="product-category">SUPER цена</div>
+                            <h3 class="product-title">PlayStation 5 + 2 геймпада</h3>
+                            <div class="product-condition">
+                                <span class="condition-badge condition-excellent">Идеальное</span>
+                                <span class="product-warranty">Гарантия 30 дней</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="price-current">35 990 ₽</span>
+                                <span class="price-old">59 990 ₽</span>
+                            </div>
+                            <a href="https://t.me/tehnosbyt" target="_blank" class="btn btn-primary btn-block">Написать в Telegram</a>
+                        </div>
+                    </div>
+
+                    <!-- Smartphones -->
+                    <div class="product-card" data-category="smartphones">
+                        <div class="product-badge">-25%</div>
+                        <div class="product-image">
+                            <img src="img/products/iphone-14.jpg" alt="iPhone 14 Pro" onerror="this.src='img/placeholder.svg'">
+                        </div>
+                        <div class="product-info">
+                            <div class="product-category">Смартфоны</div>
+                            <h3 class="product-title">iPhone 14 Pro 128GB</h3>
+                            <div class="product-condition">
+                                <span class="condition-badge condition-good">Отличное</span>
+                                <span class="product-warranty">Гарантия 30 дней</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="price-current">54 990 ₽</span>
+                                <span class="price-old">72 990 ₽</span>
+                            </div>
+                            <a href="https://t.me/tehnosbyt" target="_blank" class="btn btn-primary btn-block">Написать в Telegram</a>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="smartphones">
+                        <div class="product-image">
+                            <img src="img/products/samsung-s23.jpg" alt="Samsung Galaxy S23" onerror="this.src='img/placeholder.svg'">
+                        </div>
+                        <div class="product-info">
+                            <div class="product-category">Смартфоны</div>
+                            <h3 class="product-title">Samsung Galaxy S23 256GB</h3>
+                            <div class="product-condition">
+                                <span class="condition-badge condition-excellent">Идеальное</span>
+                                <span class="product-warranty">Гарантия 30 дней</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="price-current">47 990 ₽</span>
+                            </div>
+                            <a href="https://t.me/tehnosbyt" target="_blank" class="btn btn-primary btn-block">Написать в Telegram</a>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="smartphones">
+                        <div class="product-badge badge-hot">Хит</div>
+                        <div class="product-image">
+                            <img src="img/products/xiaomi-13.jpg" alt="Xiaomi 13" onerror="this.src='img/placeholder.svg'">
+                        </div>
+                        <div class="product-info">
+                            <div class="product-category">Смартфоны</div>
+                            <h3 class="product-title">Xiaomi 13 256GB</h3>
+                            <div class="product-condition">
+                                <span class="condition-badge condition-good">Отличное</span>
+                                <span class="product-warranty">Гарантия 30 дней</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="price-current">32 990 ₽</span>
+                            </div>
+                            <a href="https://t.me/tehnosbyt" target="_blank" class="btn btn-primary btn-block">Написать в Telegram</a>
+                        </div>
+                    </div>
+
+                    <!-- Laptops -->
+                    <div class="product-card" data-category="laptops">
+                        <div class="product-badge">-30%</div>
+                        <div class="product-image">
+                            <img src="img/products/macbook-air.jpg" alt="MacBook Air M2" onerror="this.src='img/placeholder.svg'">
+                        </div>
+                        <div class="product-info">
+                            <div class="product-category">Ноутбуки</div>
+                            <h3 class="product-title">MacBook Air M2 256GB</h3>
+                            <div class="product-condition">
+                                <span class="condition-badge condition-excellent">Идеальное</span>
+                                <span class="product-warranty">Гарантия 60 дней</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="price-current">79 990 ₽</span>
+                                <span class="price-old">114 990 ₽</span>
+                            </div>
+                            <a href="https://t.me/tehnosbyt" target="_blank" class="btn btn-primary btn-block">Написать в Telegram</a>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="laptops">
+                        <div class="product-image">
+                            <img src="img/products/thinkpad.jpg" alt="ThinkPad X1 Carbon" onerror="this.src='img/placeholder.svg'">
+                        </div>
+                        <div class="product-info">
+                            <div class="product-category">Ноутбуки</div>
+                            <h3 class="product-title">ThinkPad X1 Carbon Gen 10</h3>
+                            <div class="product-condition">
+                                <span class="condition-badge condition-good">Отличное</span>
+                                <span class="product-warranty">Гарантия 60 дней</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="price-current">64 990 ₽</span>
+                            </div>
+                            <a href="https://t.me/tehnosbyt" target="_blank" class="btn btn-primary btn-block">Написать в Telegram</a>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="laptops">
+                        <div class="product-badge badge-hot">Игровой</div>
+                        <div class="product-image">
+                            <img src="img/products/asus-rog.jpg" alt="ASUS ROG" onerror="this.src='img/placeholder.svg'">
+                        </div>
+                        <div class="product-info">
+                            <div class="product-category">Ноутбуки</div>
+                            <h3 class="product-title">ASUS ROG Strix G15</h3>
+                            <div class="product-condition">
+                                <span class="condition-badge condition-good">Отличное</span>
+                                <span class="product-warranty">Гарантия 60 дней</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="price-current">72 990 ₽</span>
+                            </div>
+                            <a href="https://t.me/tehnosbyt" target="_blank" class="btn btn-primary btn-block">Написать в Telegram</a>
+                        </div>
+                    </div>
+
+                    <!-- TV -->
+                    <div class="product-card" data-category="tv">
+                        <div class="product-image">
+                            <img src="img/products/lg-oled.jpg" alt="LG OLED 55" onerror="this.src='img/placeholder.svg'">
+                        </div>
+                        <div class="product-info">
+                            <div class="product-category">Телевизоры</div>
+                            <h3 class="product-title">LG OLED 55" 4K</h3>
+                            <div class="product-condition">
+                                <span class="condition-badge condition-good">Отличное</span>
+                                <span class="product-warranty">Гарантия 30 дней</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="price-current">54 990 ₽</span>
+                            </div>
+                            <a href="https://t.me/tehnosbyt" target="_blank" class="btn btn-primary btn-block">Написать в Telegram</a>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="tv">
+                        <div class="product-badge">-20%</div>
+                        <div class="product-image">
+                            <img src="img/products/samsung-tv.jpg" alt="Samsung QLED 65" onerror="this.src='img/placeholder.svg'">
+                        </div>
+                        <div class="product-info">
+                            <div class="product-category">Телевизоры</div>
+                            <h3 class="product-title">Samsung QLED 65" 4K</h3>
+                            <div class="product-condition">
+                                <span class="condition-badge condition-excellent">Идеальное</span>
+                                <span class="product-warranty">Гарантия 30 дней</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="price-current">69 990 ₽</span>
+                                <span class="price-old">89 990 ₽</span>
+                            </div>
+                            <a href="https://t.me/tehnosbyt" target="_blank" class="btn btn-primary btn-block">Написать в Telegram</a>
+                        </div>
+                    </div>
+
+                    <!-- Gaming -->
+                    <div class="product-card" data-category="gaming">
+                        <div class="product-badge badge-hot">Хит</div>
+                        <div class="product-image">
+                            <img src="img/products/ps5.jpg" alt="PlayStation 5" onerror="this.src='img/placeholder.svg'">
+                        </div>
+                        <div class="product-info">
+                            <div class="product-category">Игровые приставки</div>
+                            <h3 class="product-title">PlayStation 5 Digital</h3>
+                            <div class="product-condition">
+                                <span class="condition-badge condition-excellent">Идеальное</span>
+                                <span class="product-warranty">Гарантия 30 дней</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="price-current">39 990 ₽</span>
+                            </div>
+                            <a href="https://t.me/tehnosbyt" target="_blank" class="btn btn-primary btn-block">Написать в Telegram</a>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="gaming">
+                        <div class="product-image">
+                            <img src="img/products/xbox.jpg" alt="Xbox Series X" onerror="this.src='img/placeholder.svg'">
+                        </div>
+                        <div class="product-info">
+                            <div class="product-category">Игровые приставки</div>
+                            <h3 class="product-title">Xbox Series X 1TB</h3>
+                            <div class="product-condition">
+                                <span class="condition-badge condition-good">Отличное</span>
+                                <span class="product-warranty">Гарантия 30 дней</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="price-current">36 990 ₽</span>
+                            </div>
+                            <a href="https://t.me/tehnosbyt" target="_blank" class="btn btn-primary btn-block">Написать в Telegram</a>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="gaming">
+                        <div class="product-image">
+                            <img src="img/products/switch.jpg" alt="Nintendo Switch" onerror="this.src='img/placeholder.svg'">
+                        </div>
+                        <div class="product-info">
+                            <div class="product-category">Игровые приставки</div>
+                            <h3 class="product-title">Nintendo Switch OLED</h3>
+                            <div class="product-condition">
+                                <span class="condition-badge condition-good">Отличное</span>
+                                <span class="product-warranty">Гарантия 30 дней</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="price-current">22 990 ₽</span>
+                            </div>
+                            <a href="https://t.me/tehnosbyt" target="_blank" class="btn btn-primary btn-block">Написать в Telegram</a>
+                        </div>
+                    </div>
+
+                    <!-- Tools -->
+                    <div class="product-card" data-category="tools">
+                        <div class="product-image">
+                            <img src="img/products/makita-drill.jpg" alt="Makita DHP486" onerror="this.src='img/placeholder.svg'">
+                        </div>
+                        <div class="product-info">
+                            <div class="product-category">Инструменты</div>
+                            <h3 class="product-title">Makita DHP486 + 2 АКБ</h3>
+                            <div class="product-condition">
+                                <span class="condition-badge condition-good">Отличное</span>
+                                <span class="product-warranty">Гарантия 14 дней</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="price-current">18 990 ₽</span>
+                            </div>
+                            <a href="https://t.me/tehnosbyt" target="_blank" class="btn btn-primary btn-block">Написать в Telegram</a>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="tools">
+                        <div class="product-badge">-15%</div>
+                        <div class="product-image">
+                            <img src="img/products/bosch.jpg" alt="Bosch GSR 18V" onerror="this.src='img/placeholder.svg'">
+                        </div>
+                        <div class="product-info">
+                            <div class="product-category">Инструменты</div>
+                            <h3 class="product-title">Bosch GSR 18V-90 + кейс</h3>
+                            <div class="product-condition">
+                                <span class="condition-badge condition-excellent">Идеальное</span>
+                                <span class="product-warranty">Гарантия 14 дней</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="price-current">14 990 ₽</span>
+                                <span class="price-old">17 990 ₽</span>
+                            </div>
+                            <a href="https://t.me/tehnosbyt" target="_blank" class="btn btn-primary btn-block">Написать в Telegram</a>
+                        </div>
+                    </div>
+
+                    <!-- Appliances -->
+                    <div class="product-card" data-category="appliances">
+                        <div class="product-image">
+                            <img src="img/products/washing.jpg" alt="Стиральная машина" onerror="this.src='img/placeholder.svg'">
+                        </div>
+                        <div class="product-info">
+                            <div class="product-category">Бытовая техника</div>
+                            <h3 class="product-title">Samsung WW80T3040 8кг</h3>
+                            <div class="product-condition">
+                                <span class="condition-badge condition-good">Отличное</span>
+                                <span class="product-warranty">Гарантия 30 дней</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="price-current">24 990 ₽</span>
+                            </div>
+                            <a href="https://t.me/tehnosbyt" target="_blank" class="btn btn-primary btn-block">Написать в Telegram</a>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="appliances">
+                        <div class="product-image">
+                            <img src="img/products/fridge.jpg" alt="Холодильник" onerror="this.src='img/placeholder.svg'">
+                        </div>
+                        <div class="product-info">
+                            <div class="product-category">Бытовая техника</div>
+                            <h3 class="product-title">LG GA-B509CLWL No Frost</h3>
+                            <div class="product-condition">
+                                <span class="condition-badge condition-good">Отличное</span>
+                                <span class="product-warranty">Гарантия 30 дней</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="price-current">34 990 ₽</span>
+                            </div>
+                            <a href="https://t.me/tehnosbyt" target="_blank" class="btn btn-primary btn-block">Написать в Telegram</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Empty State -->
+                <div class="catalog-empty" style="display: none;">
+                    <div class="empty-icon">📦</div>
+                    <h3>Товары не найдены</h3>
+                    <p>В этой категории пока нет товаров. Попробуйте выбрать другую категорию.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="section cta-parallax" style="background-image: url('img/2.jpg');">
+            <div class="container">
+                <div class="cta-block">
+                    <h2>Не нашли нужный товар?</h2>
+                    <p>Напишите нам — подберём технику под ваш запрос или сообщим о поступлении!</p>
+                    <div class="cta-buttons">
+                        <a href="https://t.me/tehnosbyt" target="_blank" class="btn btn-primary btn-lg">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+                            </svg>
+                            Написать в Telegram
+                        </a>
+                        <a href="tel:+78442000000" class="btn btn-outline-light btn-lg">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                            </svg>
+                            Позвонить
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        Техно<span>Сбыт</span>
+                    </a>
+                    <p>Комиссионный магазин техники в Михайловке. Покупка, продажа и обмен с 2007 года.</p>
+                </div>
+
+                <div class="footer-nav">
+                    <h4>Покупателям</h4>
+                    <ul>
+                        <li><a href="catalog.html">Каталог</a></li>
+                        <li><a href="techno-select.html">TechnoSelect</a></li>
+                        <li><a href="dostavka.html">Доставка</a></li>
+                        <li><a href="garantiya.html">Гарантия</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-nav">
+                    <h4>Продавцам</h4>
+                    <ul>
+                        <li><a href="skupka.html">Скупка техники</a></li>
+                        <li><a href="skupka.html#prices">Цены на скупку</a></li>
+                        <li><a href="about.html">О компании</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-contacts">
+                    <h4>Контакты</h4>
+                    <p>г. Михайловка, ул. Ленина, 123</p>
+                    <p><a href="tel:+78442000000">8 (844) 200-00-00</a></p>
+                    <a href="https://t.me/tehnosbyt" target="_blank" class="btn btn-primary btn-sm">Telegram</a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2007–2024 Техносбыт. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Telegram Widget -->
+    <a href="https://t.me/tehnosbyt" target="_blank" class="telegram-widget" aria-label="Написать в Telegram">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+        </svg>
+    </a>
+
+    <!-- Scripts -->
+    <script src="js/script.js"></script>
+    <script>
+        // Catalog filter functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const filterBtns = document.querySelectorAll('.filter-btn');
+            const products = document.querySelectorAll('.product-card');
+            const emptyState = document.querySelector('.catalog-empty');
+
+            // Функция фильтрации
+            function filterByCategory(category) {
+                let visibleCount = 0;
+
+                // Обновляем активную кнопку
+                filterBtns.forEach(btn => {
+                    btn.classList.remove('active');
+                    if (btn.dataset.category === category) {
+                        btn.classList.add('active');
+                    }
+                });
+
+                // Если категория не найдена, показываем все
+                const hasCategory = Array.from(filterBtns).some(btn => btn.dataset.category === category);
+                if (!hasCategory) {
+                    category = 'all';
+                    filterBtns.forEach(btn => {
+                        if (btn.dataset.category === 'all') btn.classList.add('active');
+                    });
+                }
+
+                // Фильтруем товары
+                products.forEach(product => {
+                    if (category === 'all' || product.dataset.category === category) {
+                        product.style.display = 'block';
+                        visibleCount++;
+                    } else {
+                        product.style.display = 'none';
+                    }
+                });
+
+                // Показываем/скрываем пустое состояние
+                if (emptyState) {
+                    emptyState.style.display = visibleCount === 0 ? 'block' : 'none';
+                }
+            }
+
+            // Проверяем URL параметр при загрузке
+            const urlParams = new URLSearchParams(window.location.search);
+            const categoryFromUrl = urlParams.get('category');
+
+            if (categoryFromUrl) {
+                filterByCategory(categoryFromUrl);
+            }
+
+            // Клик по кнопкам фильтра
+            filterBtns.forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const category = this.dataset.category;
+                    filterByCategory(category);
+
+                    // Обновляем URL без перезагрузки
+                    const newUrl = category === 'all'
+                        ? window.location.pathname
+                        : `${window.location.pathname}?category=${category}`;
+                    history.pushState({}, '', newUrl);
+                });
+            });
+        });
+    </script>
+</body>
+</html>
