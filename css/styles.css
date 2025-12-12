@@ -152,7 +152,11 @@ img {
 }
 
 .section-title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--gray-900);
     margin-bottom: 1rem;
+    line-height: 1.2;
 }
 
 .section-subtitle {
@@ -160,6 +164,7 @@ img {
     color: var(--gray-600);
     max-width: 600px;
     margin: 0 auto;
+    line-height: 1.6;
 }
 
 /* ========================================
@@ -3891,6 +3896,45 @@ body.page-technoselect {
 .animate-on-scroll.animate-flip.animated {
     opacity: 1;
     transform: perspective(400px) rotateY(0);
+}
+
+/* Reveal анимации для скролла */
+.reveal,
+.reveal-left,
+.reveal-right {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.reveal-left {
+    transform: translateX(-30px);
+}
+
+.reveal-right {
+    transform: translateX(30px);
+}
+
+.reveal.active,
+.reveal-left.active,
+.reveal-right.active {
+    opacity: 1;
+    transform: translate(0, 0);
+}
+
+/* Автоматическая анимация для section-title и section-subtitle */
+.section-title,
+.section-subtitle {
+    opacity: 0;
+    animation: fadeInUp 0.8s ease-out forwards;
+}
+
+.section-title {
+    animation-delay: 0.1s;
+}
+
+.section-subtitle {
+    animation-delay: 0.3s;
 }
 
 .animate-on-scroll.animate-rotate {
