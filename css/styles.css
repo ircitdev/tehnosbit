@@ -2221,6 +2221,52 @@ img {
     color: var(--primary);
 }
 
+/* Стили для контактов с иконками */
+.footer-phone,
+.footer-email {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.footer-phone svg,
+.footer-email svg {
+    flex-shrink: 0;
+    color: var(--primary);
+}
+
+.footer-store {
+    margin-top: 1.5rem;
+    padding-top: 1rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footer-store:first-of-type {
+    margin-top: 1rem;
+}
+
+.footer-store strong {
+    color: var(--gray-300);
+}
+
+.footer-address,
+.footer-hours {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.5rem;
+    margin: 0.5rem 0;
+    font-size: 0.875rem;
+    color: var(--gray-400);
+}
+
+.footer-address svg,
+.footer-hours svg {
+    flex-shrink: 0;
+    margin-top: 2px;
+    color: var(--primary);
+}
+
 /* ========================================
    СТРАНИЦА ОТЗЫВОВ
    ======================================== */
